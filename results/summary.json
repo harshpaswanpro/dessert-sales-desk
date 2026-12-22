@@ -1,0 +1,226 @@
+{
+  "mapped": 1651,
+  "leads": 1253,
+  "kinds": {
+    "cafe": 174,
+    "restaurant": 750,
+    "office": 329
+  },
+  "left_out": {
+    "chain": 138,
+    "mapped twice": 11,
+    "not an office": 64,
+    "poor fit": 135,
+    "rival": 50
+  },
+  "kitchen": "Madhapur",
+  "pitches": 120,
+  "plans": {
+    "list": {
+      "orders": 18.2,
+      "on_time": 7.95,
+      "km": 126.78,
+      "earns": 3411.29
+    },
+    "near": {
+      "orders": 6.72,
+      "on_time": 6.72,
+      "km": 4.45,
+      "earns": 4275.4
+    },
+    "street": {
+      "orders": 10.75,
+      "on_time": 10.29,
+      "km": 46.69,
+      "earns": 5237.04
+    }
+  },
+  "days": [
+    "Borabanda",
+    "Ameerpet",
+    "Narayanguda",
+    "Nampally",
+    "Khilwat",
+    "Ameerpet",
+    "Yousufguda",
+    "Jawahar Nagar",
+    "Lakdi-ka-pul",
+    "Somajiguda"
+  ],
+  "kitchens": {
+    "Madhapur": {
+      "list": {
+        "orders": 18.2,
+        "on_time": 7.95,
+        "km": 126.78,
+        "earns": 3411.29
+      },
+      "near": {
+        "orders": 6.72,
+        "on_time": 6.72,
+        "km": 4.45,
+        "earns": 4275.4
+      },
+      "street": {
+        "orders": 10.75,
+        "on_time": 10.29,
+        "km": 46.69,
+        "earns": 5237.04
+      }
+    },
+    "Banjara Hills": {
+      "list": {
+        "orders": 18.2,
+        "on_time": 7.44,
+        "km": 125.01,
+        "earns": 3157.7
+      },
+      "near": {
+        "orders": 8.07,
+        "on_time": 8.07,
+        "km": 16.53,
+        "earns": 4480.56
+      },
+      "street": {
+        "orders": 10.52,
+        "on_time": 10.35,
+        "km": 35.34,
+        "earns": 5309.2
+      }
+    },
+    "Kukatpally": {
+      "list": {
+        "orders": 18.2,
+        "on_time": 7.57,
+        "km": 127.36,
+        "earns": 3208.37
+      },
+      "near": {
+        "orders": 8.55,
+        "on_time": 8.51,
+        "km": 26.41,
+        "earns": 4645.31
+      },
+      "street": {
+        "orders": 10.39,
+        "on_time": 9.91,
+        "km": 49.08,
+        "earns": 5075.13
+      }
+    },
+    "LB Nagar": {
+      "list": {
+        "orders": 18.2,
+        "on_time": 7.35,
+        "km": 129.0,
+        "earns": 3083.02
+      },
+      "near": {
+        "orders": 9.0,
+        "on_time": 8.65,
+        "km": 37.22,
+        "earns": 4521.52
+      },
+      "street": {
+        "orders": 10.75,
+        "on_time": 10.35,
+        "km": 41.05,
+        "earns": 5265.64
+      }
+    }
+  },
+  "what_if": [
+    {
+      "change": "Rider averages 25 km/h",
+      "plans": {
+        "list": {
+          "orders": 18.2,
+          "on_time": 9.82,
+          "km": 126.78,
+          "earns": 4393.04
+        },
+        "near": {
+          "orders": 6.72,
+          "on_time": 6.72,
+          "km": 4.45,
+          "earns": 4275.4
+        },
+        "street": {
+          "orders": 10.78,
+          "on_time": 10.55,
+          "km": 56.94,
+          "earns": 5340.02
+        }
+      }
+    },
+    {
+      "change": "Four hours to deliver",
+      "plans": {
+        "list": {
+          "orders": 18.2,
+          "on_time": 10.26,
+          "km": 126.78,
+          "earns": 4625.79
+        },
+        "near": {
+          "orders": 6.72,
+          "on_time": 6.72,
+          "km": 4.45,
+          "earns": 4275.4
+        },
+        "street": {
+          "orders": 10.93,
+          "on_time": 10.83,
+          "km": 57.68,
+          "earns": 5483.15
+        }
+      }
+    },
+    {
+      "change": "Every pitch has the same odds",
+      "plans": {
+        "list": {
+          "orders": 9.72,
+          "on_time": 6.11,
+          "km": 93.02,
+          "earns": 2649.62
+        },
+        "near": {
+          "orders": 9.5,
+          "on_time": 9.5,
+          "km": 5.09,
+          "earns": 6466.07
+        },
+        "street": {
+          "orders": 9.34,
+          "on_time": 9.27,
+          "km": 29.49,
+          "earns": 6323.15
+        }
+      }
+    },
+    {
+      "change": "Half as many wins",
+      "plans": {
+        "list": {
+          "orders": 9.14,
+          "on_time": 5.91,
+          "km": 89.79,
+          "earns": 2564.04
+        },
+        "near": {
+          "orders": 3.44,
+          "on_time": 3.44,
+          "km": 3.01,
+          "earns": 2176.46
+        },
+        "street": {
+          "orders": 5.29,
+          "on_time": 5.25,
+          "km": 42.06,
+          "earns": 2605.99
+        }
+      }
+    }
+  ]
+}

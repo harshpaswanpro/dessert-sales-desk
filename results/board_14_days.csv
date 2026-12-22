@@ -1,0 +1,23 @@
+Task Name,Section/Column,Due Date,Notes
+List every open B2B lead and who last spoke to them,Audit,2027-01-04,"Done when: One list, no duplicates, each with an owner and a next date"
+Read every delivery-app listing as a customer would,Audit,2027-01-04,"Done when: Name, photo, price, weight and allergens checked on each item; gaps counted"
+"Pitch 12 doors around Borabanda, Moosapet",Pitch,2027-01-04,"Done when: Every door has a stage, a name and a next date in the CRM"
+Ride along on one morning delivery and time it,Audit,2027-01-05,"Done when: Leave, arrive and hand-over times for every stop"
+Import crm_accounts.csv and set up the five stages,Build,2027-01-05,"Done when: 120 accounts in, each with a pitch day and three follow-up dates"
+"Pitch 12 doors around Ameerpet, SR Nagar",Pitch,2027-01-05,"Done when: Every door has a stage, a name and a next date in the CRM"
+Replace the guesses in config.yml with real numbers,Build,2027-01-06,"Done when: Kitchen address, order value, margin and minutes per stop; plan run again"
+"Pitch 12 doors around Narayanguda, Chikkadpally",Pitch,2027-01-06,"Done when: Every door has a stage, a name and a next date in the CRM"
+"Pitch 12 doors around Nampally, Abids",Pitch,2027-01-07,"Done when: Every door has a stage, a name and a next date in the CRM"
+Fix the ten worst listing gaps,Ship,2027-01-07,"Done when: Before and after screenshots, with the date"
+"Pitch 12 doors around Khilwat, Moghalpura",Pitch,2027-01-08,"Done when: Every door has a stage, a name and a next date in the CRM"
+Report week 1,Ship,2027-01-08,"Done when: Pitches, tastings, wins, boxes on time, overdue follow-ups"
+Put the dispatch and hygiene checklists on the task board,Build,2027-01-11,"Done when: Used on three mornings in a row, with every box signed"
+Pitch 12 doors around Ameerpet,Pitch,2027-01-11,"Done when: Every door has a stage, a name and a next date in the CRM"
+"Pitch 12 doors around Yousufguda, Vengal Rao Nagar",Pitch,2027-01-12,"Done when: Every door has a stage, a name and a next date in the CRM"
+Start one offer test on one dessert,Ship,2027-01-12,Done when: Success measure and number of people written down before it starts
+"Pitch 12 doors around Jawahar Nagar, Barkatpura",Pitch,2027-01-13,"Done when: Every door has a stage, a name and a next date in the CRM"
+Send tasting boxes to ten food creators near won accounts,Ship,2027-01-13,"Done when: Boxes sent, posts made and orders with their code counted"
+Automate the daily sales and dispatch note,Build,2027-01-14,Done when: Sent by 12:00 with no typing; checked by hand against two days
+"Pitch 12 doors around Lakdi-ka-pul, Saifabad",Pitch,2027-01-14,"Done when: Every door has a stage, a name and a next date in the CRM"
+"Pitch 12 doors around Somajiguda, Khairatabad",Pitch,2027-01-15,"Done when: Every door has a stage, a name and a next date in the CRM"
+Report week 2 and choose the next streets,Ship,2027-01-15,"Done when: Real win rate beside the guess; keep, change or stop each street"
