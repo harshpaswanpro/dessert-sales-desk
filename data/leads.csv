@@ -1,0 +1,1652 @@
+type,id,name,kind,branded,lat,lon
+node,14098845100,.RAW Cafe,cafe,False,17.49045,78.53835
+node,5405055149,13 Dhaba,restaurant,False,17.4375,78.36563
+node,12848239604,24/7 corporate office,office,False,17.40231,78.54602
+node,7021303620,37 Media,office,False,17.44268,78.38614
+node,7244059242,3rd camous canteen,restaurant,False,17.56148,78.44787
+node,1042239866,4 Seasons,restaurant,False,17.45805,78.37163
+node,7035236531,4 Seasons,restaurant,False,17.43456,78.38643
+node,6822126648,7 Seven Hills Restaurant,restaurant,False,17.45913,78.60486
+node,7025820863,7Ten Spa,cafe,False,17.43593,78.40298
+node,8110848041,9 amma mandi,restaurant,False,17.44736,78.57188
+node,14468935511,90's cafe,cafe,False,17.42214,78.64855
+way,356193059,91Springboard,office,False,17.44072,78.39828
+node,11084918135,A.K cafe,cafe,False,17.45425,78.41052
+node,14387293137,A1 Food Court / Chicken Pakoda Point,restaurant,False,17.37204,78.52429
+node,5965559686,Aadi Raghavendra Udupi Veg,restaurant,False,17.44415,78.3881
+node,7021303627,Aadithya IT Service,office,False,17.44239,78.38737
+node,6909347687,Aaha Coffee Shop,cafe,False,17.40668,78.39036
+node,6909365985,Aaha Food Village,restaurant,False,17.40674,78.39031
+node,10795095588,Aaromale,restaurant,False,17.41284,78.40662
+node,9369819264,Aaswadh,restaurant,False,17.48161,78.57593
+way,1349738795,Aazebo - The Royal Arabian Restaurant,restaurant,False,17.3962,78.42405
+way,265631788,abbai tiffin center,restaurant,False,17.41339,78.49025
+node,6996936918,ABC,restaurant,False,17.31175,78.51928
+node,6249187285,Abhiruchi,restaurant,False,17.48573,78.38882
+node,6994597339,Abhiruchi,restaurant,False,17.43777,78.39008
+node,5942783245,Abhiruchi Restaurant,restaurant,False,17.44562,78.38618
+node,7021303632,Abridge Sol,office,False,17.44238,78.38615
+node,4566238603,Absolute Barbecues (ABs),restaurant,False,17.43836,78.39779
+node,6036883486,Absolute barbeque (ab's),restaurant,False,17.44297,78.3574
+node,9770198992,Absolute Online Web | Website Designers in Hyderabad | Digital Marketing in Hyderabad | SEO Services in Hyderabad,office,False,17.36473,78.50634
+node,12848296874,accenture,office,False,17.41789,78.34632
+node,12848301524,Accenture,office,False,17.41842,78.34782
+node,7199695312,Accenture HDC3,office,False,17.42127,78.3747
+node,13021184118,Accenture Services Private Limited,office,False,17.41909,78.34824
+node,13535859847,Accro,cafe,False,17.42113,78.44768
+node,4187300502,Adarsh Cafe,cafe,False,17.40585,78.47292
+node,6372374836,adharsha sweet shop,restaurant,False,17.3756,78.5411
+node,11447371958,ADP,office,False,17.41538,78.35428
+node,6208465485,Afgan Darbar Resturant,restaurant,False,17.40304,78.46225
+node,7021303665,Agiliq Info Solutions India Private Ltd,office,False,17.43787,78.39577
+node,9369175405,Aha (Arha Media & Broadcasting Private Limited),office,False,17.42633,78.43875
+node,10897832054,AHA Chinese Restaurant,restaurant,False,17.40129,78.56593
+node,13965391448,Ahanva,restaurant,False,17.42655,78.32992
+node,10718148979,Aharam,restaurant,False,17.44176,78.37684
+node,6248961886,Ahilobhilam Foods,restaurant,False,17.45499,78.38414
+node,9669420010,Ahoy Restro,restaurant,False,17.5541,78.49339
+way,356416787,Airtel,office,False,17.44328,78.47494
+node,4515049365,airtel,office,False,17.4581,78.37149
+node,6429440385,Airtel,office,False,17.48282,78.41377
+node,4650619499,AIRTEL OFFICE,office,False,17.3486,78.55246
+node,14233367968,AISECURE LLP,office,False,17.42709,78.44424
+node,3391101895,Aishwarya,restaurant,False,17.52272,78.44394
+node,4523070490,Aishwarya Metro Restaurent A/C,restaurant,False,17.48919,78.45036
+node,6822126642,Akhila Tiffins,restaurant,False,17.43979,78.44158
+node,7246579316,Akshaya,restaurant,False,17.40122,78.56257
+node,8107785189,Akshya Tiffens,restaurant,False,17.4505,78.42449
+node,6822126537,Al Hejaz Cafeteria,restaurant,False,17.39184,78.42651
+way,1551222726,Al rabia wrap,restaurant,False,17.39501,78.43218
+node,5405054245,Al saba resturant,restaurant,False,17.43369,78.36949
+node,6779797463,al-madini mandi house,restaurant,False,17.37361,78.50253
+way,264993835,al-saba restaurant,restaurant,False,17.43778,78.43991
+way,361507579,Alfa cafe,restaurant,False,17.43461,78.5007
+node,626897176,ali cafe,cafe,False,17.36537,78.48709
+node,11084918136,Ali Cafe,cafe,False,17.45428,78.41097
+node,6758497444,Ali Star Hotel,restaurant,False,17.42028,78.51314
+way,776398749,ali's cafe,cafe,False,17.33983,78.36958
+node,4418972989,Almas,restaurant,False,17.44265,78.44164
+node,13361820588,Almond House,cafe,False,17.44085,78.5032
+node,6308262617,AM PM Hotel,cafe,False,17.40846,78.49223
+way,793742731,Am- Pm cafe,cafe,False,17.44692,78.35325
+node,8995827803,AM-PM Shawarma,restaurant,False,17.39683,78.42337
+node,10836288177,Aman Hotel,restaurant,False,17.3765,78.43045
+node,9766930174,Amano Cafe,cafe,False,17.33711,78.57092
+node,8107767453,Amaravathi Tiffens,restaurant,False,17.44057,78.44162
+node,9414622045,Amaravati Restaurant,restaurant,False,17.34256,78.55531
+node,2963335213,Amazon,office,False,17.44135,78.38098
+node,11099906805,Amazon,office,False,17.44793,78.37214
+node,12852053076,Amazon Developement center,office,False,17.4202,78.34569
+node,7021303693,Amazon Development Center,office,False,17.43757,78.38547
+node,11003063032,Amazon Development Centre India Pvt. Ltd. (HYD20),office,False,17.40425,78.33052
+way,782009439,Amazon Hyderabad Campus,office,False,17.42024,78.34535
+node,7021303608,Amber,restaurant,False,17.43678,78.38914
+node,7025820812,Amber,restaurant,False,17.43678,78.38914
+node,4646388694,Ambica Mess,restaurant,False,17.41266,78.39531
+node,6693360862,Amfah Biryani,restaurant,False,17.39434,78.44029
+node,9093598817,Ammamagari Illu,cafe,False,17.40292,78.45711
+way,568468273,Amogha Tiffin Center,restaurant,False,17.48921,78.5506
+node,12413100573,Amogham,restaurant,False,17.49405,78.40452
+node,7113730686,Amrutha paradise,restaurant,False,17.49467,78.39517
+node,3148718104,ams Semiconductors India Pvt. Ltd.,office,False,17.44513,78.37611
+node,4196826121,Anand Bhavan,restaurant,False,17.44057,78.48578
+node,626897584,Anand Bhavan (vegetarian),restaurant,False,17.36476,78.47548
+node,6390338960,Anand Tiffins,restaurant,False,17.36819,78.52501
+node,4415336191,andhra cafe,cafe,False,17.41119,78.49268
+node,1215790311,Angaara,restaurant,False,17.45972,78.3665
+node,2428137451,Angaara Restaurant,restaurant,False,17.49701,78.36069
+node,6822126483,Angaara5 Restaurant,restaurant,False,17.39154,78.46528
+node,10277927479,ani,restaurant,False,17.44082,78.55472
+node,7025803845,Ankapur Kitchen,restaurant,False,17.44525,78.3908
+node,1699060676,annapoorna,restaurant,False,17.46927,78.36565
+node,11034008431,Annapoorna Darshini Tiffins & Meals,restaurant,False,17.42533,78.45735
+node,5482822501,Annapurna,restaurant,False,17.44333,78.39167
+node,6575179575,Annapurna Restaurant,restaurant,False,17.41951,78.56516
+node,5469130135,Annapurna Tiffens,restaurant,False,17.45184,78.39152
+node,9369549951,Annapurna tiffins,restaurant,False,17.45363,78.56581
+node,3388911677,Anupama Restaurant,restaurant,False,17.49339,78.40362
+node,7244480683,Anupama Restaurant,restaurant,False,17.39465,78.43838
+node,7021303634,Apex Covantage,office,False,17.44242,78.38742
+node,5942783243,Appetito,restaurant,False,17.44565,78.38597
+node,6372299524,appus fast food,restaurant,False,17.37538,78.54124
+node,9093559317,Aqeeq Multi Cuisine Restaurant & Cafe 555,restaurant,False,17.40398,78.4516
+node,4378873492,Aqua Cafe,cafe,False,17.38867,78.50369
+node,7025820868,Arbiva Technologies Pvt Ltd,office,False,17.44018,78.3934
+node,7021303694,Arcesium India Pvt Ltd,office,False,17.43747,78.38543
+node,11690847010,arch cafe,cafe,False,17.36129,78.54473
+node,11484298991,Ariban Mandi Knights,restaurant,False,17.50962,78.30004
+node,890310144,Aromas of China,restaurant,False,17.41507,78.44947
+way,357354905,arun icecream,cafe,False,17.35768,78.52155
+node,13190020915,Arunachalam,restaurant,False,17.54108,78.39251
+node,13208170233,Arya Bhavan,restaurant,False,17.45091,78.4369
+node,13208186040,Arya Bhavan,restaurant,False,17.42725,78.4518
+node,13954891165,Arya Tiffins,restaurant,False,17.4431,78.47776
+node,6684817718,AS Chakravarthy NCFM Academy,office,False,17.4366,78.44476
+way,1534512664,Asembli,restaurant,False,17.41534,78.35355
+node,10279697196,Ashok Leyland Financial Services,office,False,17.33982,78.56432
+node,6191414048,Ashwaadha,office,False,17.44158,78.38781
+node,10279842278,Asiatic cafe,cafe,False,17.42214,78.45483
+node,675646783,Astoria,restaurant,False,17.40649,78.49698
+node,7025820841,Athena Technology Solution,office,False,17.43662,78.3957
+node,7836389751,Athidhi Restaurant,restaurant,False,17.49404,78.35243
+node,7836389753,Athidhi Takeaway,restaurant,False,17.494,78.35236
+node,6822126500,Athidi Aahar,restaurant,False,17.47325,78.42188
+node,7473077258,Athidi Family Restaurant,restaurant,False,17.39904,78.5607
+node,12538877497,Aurant Restaurant,restaurant,False,17.47665,78.56519
+node,5391687983,Auto Rox,office,False,17.4358,78.36005
+node,11597368919,Autumn Leaf,cafe,False,17.43379,78.40201
+node,1802664777,Aviyal Veg Restaurant,restaurant,False,17.44706,78.37836
+way,1256876005,Ayappa Hotel,restaurant,False,17.52103,78.44146
+node,7021303734,Ayathi Restaurant,restaurant,False,17.44506,78.38562
+node,7088365506,Ayyangar Bakery,restaurant,False,17.4394,78.44838
+node,7025820772,Ayyanna Infra corporate Office,office,False,17.44675,78.39969
+node,6191762120,B- Eats,restaurant,False,17.44319,78.38806
+node,6840941123,B. DUBS,cafe,False,17.43378,78.40496
+node,2964616767,BA Continuum India Pvt Ltd,office,False,17.44479,78.37919
+node,4716873493,Bahar Cafe,restaurant,False,17.49493,78.33804
+node,5611008663,Bahar café,restaurant,False,17.44724,78.37847
+node,5957505785,Bajaj Housing Finance Ltd,office,False,17.44513,78.38662
+node,6935469225,BAKE 2 BAKE,cafe,False,17.47964,78.4807
+node,7025820773,Bake Factory Kitchens,restaurant,False,17.44622,78.39889
+node,14387307615,Baker's Paradise,restaurant,False,17.37201,78.52431
+node,4508429695,Balaji darshan,cafe,False,17.40873,78.49049
+node,12538877498,Balaji Family Dhaba,restaurant,False,17.47662,78.56523
+node,12558490781,BAMBOO PARADISE,restaurant,False,17.47897,78.62497
+node,10300324812,Banjara 9,restaurant,False,17.40705,78.45166
+node,2963306529,Bank of America,office,False,17.44171,78.37972
+node,6594823491,Barbeque Nation,restaurant,True,17.42419,78.344
+node,11358156631,Barbeque Nation,restaurant,False,17.48379,78.38888
+node,13737411702,BARBEQUE NATION,restaurant,False,17.45728,78.36566
+node,10280159820,Barbeque Nation - Banjara Hills,restaurant,False,17.41514,78.45028
+node,7021303738,Barbeque Pride,restaurant,False,17.4349,78.40223
+node,902311099,Barista,restaurant,False,17.44328,78.47889
+node,1042239883,Barista,cafe,True,17.45797,78.37171
+node,9803882488,Barista,cafe,True,17.44614,78.36406
+node,12857134679,Barista,cafe,False,17.52074,78.39772
+node,2466611427,Barista Lavazza,cafe,False,17.42367,78.41256
+node,1883487156,Basil,restaurant,False,17.42591,78.43548
+node,4576289991,Bavarchi Multi cusine,restaurant,False,17.34355,78.55599
+way,466872240,Bawarchi,restaurant,False,17.44131,78.35928
+node,675646784,Bawarchi,restaurant,False,17.40631,78.49741
+node,3249112569,Bawarchi,restaurant,False,17.40696,78.46259
+node,7244238200,Bawarchi,restaurant,False,17.40665,78.49765
+node,8318335290,Bawarchi,restaurant,False,17.36453,78.39506
+node,14065837228,Bawarchi,restaurant,False,17.40625,78.49763
+way,357588055,Bawarchi Ac,restaurant,False,17.40675,78.49775
+way,356460179,bawarchi hotel,restaurant,False,17.36911,78.42956
+node,4107110489,Bawarchi Restaurant,restaurant,False,17.4487,78.44991
+node,6936829973,Bawarchi Restaurant,restaurant,False,17.4368,78.42875
+node,6208220792,Bawarchi Resturant,restaurant,False,17.36827,78.52589
+node,1215251806,Bawarichi,restaurant,False,17.4613,78.36681
+node,7025820764,Beach House,restaurant,False,17.43864,78.39481
+node,890303721,Beam Telecom,office,False,17.41367,78.44571
+node,9903987778,beer politics bar and kitchen,restaurant,False,17.54239,78.38544
+node,7021303700,BeetleRim Technologies Private Limited,office,False,17.45064,78.38545
+node,13100767309,Beijing bites,restaurant,False,17.50301,78.47725
+node,11460511434,Being Hungry,restaurant,False,17.4204,78.34751
+node,1885682076,Berry Cool,restaurant,False,17.42506,78.42143
+node,11578362769,BETA CAE Systems India Pvt. Ltd. (Hyderabad Office),office,False,17.4305,78.40813
+way,356233926,Beyond Coffee,cafe,False,17.42964,78.4127
+node,7608583804,Bezawada Bhojanam,restaurant,False,17.46487,78.36523
+node,13064757269,Bharateeyam The Indian Cusine,restaurant,False,17.49,78.39278
+node,7021303643,Big C corporate Office,office,False,17.44244,78.38537
+node,1042232799,Big Dosa,restaurant,False,17.44741,78.38062
+node,1641547337,Big Dosa,restaurant,False,17.44249,78.38524
+node,8386555631,Big Noodle,restaurant,False,17.45653,78.49882
+node,14022778150,Big Star,cafe,False,17.42406,78.33369
+node,7608736502,Bihari Mama Hotel,restaurant,False,17.46463,78.36547
+node,7025820849,Bijib Soft Pvt,office,False,17.43351,78.39952
+node,14242644201,Bikanervala,restaurant,False,17.3185,78.42827
+node,7027817040,BIR Solutions,office,False,17.4441,78.40096
+node,7466867132,Biryani & Biryani,restaurant,False,17.39478,78.37363
+node,1333758095,Biryani Darbar,restaurant,False,17.47112,78.50813
+way,468480052,Biryani R Kabab's,restaurant,False,17.50143,78.58756
+node,7244029374,Biryani's & More,restaurant,False,17.40714,78.39262
+node,4665333893,Biryanis,restaurant,False,17.49556,78.33199
+node,8170346620,Bismillah Hotel,restaurant,False,17.34129,78.45444
+node,11505469876,Bizionic Technologies Pvt Ltd,office,False,17.42297,78.46235
+node,7597687772,Bizviz Technologies,office,False,17.45723,78.37061
+node,7021303704,BlackGrand Stone India Private Limited,office,False,17.45125,78.38545
+node,817354056,Blue Fox,restaurant,False,17.42322,78.42754
+node,2572745836,Blue Fox,restaurant,False,17.43731,78.44599
+node,7121846779,Blue Fox,restaurant,False,17.45827,78.37122
+node,11696595594,blue fox,restaurant,False,17.35986,78.54394
+node,726709518,Blue Fox Restaurant,restaurant,False,17.40097,78.48535
+node,6205211485,Blue Moon Irani Chai Cafe,cafe,False,17.4405,78.49388
+way,840882469,Blue Sky Restaurant & Bar,restaurant,False,17.5064,78.38153
+node,11084918124,Blue Star Restaurant,restaurant,False,17.45087,78.42447
+node,14455071693,Blue Tokai,cafe,False,17.4677,78.33529
+way,355685923,Bommarillu Restaurant,restaurant,False,17.49616,78.3635
+node,10279728138,Bosch Limited,office,False,17.44378,78.37399
+node,355647266,Bowl O China,restaurant,False,17.43932,78.44736
+node,2710605813,Bowl O' China,restaurant,False,17.38964,78.42778
+node,4614311359,Bowl O'China,restaurant,False,17.44325,78.47774
+node,4773253021,Bowl-O-China,restaurant,False,17.42697,78.34395
+node,7021303642,Bricks Meadows Apart,office,False,17.44218,78.38494
+node,7025820911,Brickwood Pizza,restaurant,False,17.44129,78.38844
+node,13531355143,Broadridge,office,False,17.45818,78.37324
+node,6822126581,"Broadway Cafe, Bakers & Tiffins",cafe,False,17.46947,78.42562
+node,11422123669,Bronzy Fried Chicken,restaurant,False,17.4261,78.45693
+node,6868689295,Brothers Bawarchi,restaurant,False,17.45418,78.41938
+node,4769501963,Brundavan,restaurant,False,17.4137,78.40709
+node,2217950193,BSNL Customer Service Centre,office,False,17.33653,78.57755
+node,7244020259,BSNL Office,office,False,17.3285,78.27364
+node,7025820811,Burgandi,restaurant,False,17.43691,78.3892
+way,632251671,C-Tel Infosystems,office,False,17.44125,78.39796
+node,7021303668,CADVision Engineers Pvt Ltd,office,False,17.45097,78.38586
+node,4996033521,Cafe,restaurant,False,17.42282,78.43017
+node,6209822886,Cafe 555,cafe,False,17.40299,78.45127
+node,1932925761,Cafe Bahar,restaurant,False,17.39972,78.47858
+node,4526392729,Cafe Bahar,cafe,False,17.44145,78.44764
+node,6955225189,Cafe Bawarchi,restaurant,False,17.345,78.55254
+node,12110291337,Cafe Chit Chat Chai - Kondapur,cafe,False,17.46761,78.36055
+node,12852305277,Cafe Coffe day,cafe,False,17.40565,78.5158
+node,11484352543,cafe coffee,cafe,False,17.34695,78.55092
+way,756217349,Cafe Coffee Day,cafe,True,17.43553,78.36697
+node,817353816,Cafe Coffee Day,cafe,True,17.43585,78.40165
+node,817354267,Cafe Coffee Day,cafe,True,17.42613,78.4485
+node,888520029,Cafe Coffee Day,cafe,True,17.41319,78.44904
+node,1275490956,Cafe Coffee Day,cafe,True,17.44603,78.38611
+node,1344110839,Cafe Coffee Day,cafe,True,17.44122,78.38121
+node,1361329777,Cafe Coffee day,cafe,False,17.41701,78.54391
+node,1447172214,Cafe Coffee Day,cafe,False,17.39846,78.4821
+node,1610991383,Cafe Coffee Day,cafe,True,17.41527,78.40889
+node,1885685950,Cafe Coffee Day,cafe,True,17.42389,78.42472
+node,2014856040,Cafe Coffee Day,cafe,True,17.43884,78.39677
+node,2352123652,Cafe Coffee Day,cafe,True,17.41635,78.44793
+node,2612239214,Cafe Coffee Day,cafe,True,17.4418,78.44691
+node,3159027232,Cafe Coffee Day,cafe,True,17.43752,78.44163
+node,4614310917,Cafe Coffee Day,cafe,False,17.44054,78.48175
+node,4674762291,Cafe Coffee Day,cafe,True,17.47997,78.3166
+node,4729107489,Cafe Coffee Day,cafe,True,17.44263,78.35566
+node,5358760122,Cafe Coffee Day,cafe,True,17.41475,78.4483
+node,5405056431,Cafe Coffee Day,cafe,True,17.44277,78.35568
+node,6772788275,Cafe Coffee Day,cafe,False,17.42549,78.53394
+node,7066081507,Cafe Coffee Day,cafe,True,17.44973,78.36419
+node,7243946128,Cafe Coffee Day,cafe,True,17.49594,78.35968
+node,7244243972,Cafe Coffee Day,cafe,True,17.40033,78.50774
+node,7611073999,Cafe Coffee Day,cafe,True,17.45751,78.36442
+node,11015782751,Cafe Coffee Day,cafe,True,17.42651,78.45756
+node,10903231372,cafe day,cafe,False,17.33049,78.57452
+node,5498008714,Cafe Desire,office,False,17.45854,78.5003
+node,3166130282,Cafe Ice Magic,cafe,False,17.39406,78.4424
+node,1866946860,Cafe Latte,cafe,False,17.4648,78.50327
+node,453580264,Cafe Mocha,restaurant,False,17.41864,78.44488
+node,2957337541,Cafe Nandini,restaurant,False,17.44116,78.36032
+node,3384147271,cafe nandini,restaurant,False,17.42684,78.4155
+node,7966160254,Cafe Nandini,restaurant,False,17.41719,78.43136
+node,11771783710,Cafe Niloufer,cafe,False,17.41333,78.42773
+way,1593967878,Cafe Nook,cafe,False,17.47014,78.30475
+node,892055989,Cafe Sarvi,cafe,False,17.41318,78.45935
+way,343607169,cafe shop,cafe,False,17.49398,78.40338
+node,14416296075,Cafe street,cafe,False,17.38671,78.53122
+node,10277927482,cafe1,cafe,False,17.43812,78.54236
+way,1313207393,Cafeteria 2,cafe,False,17.4479,78.63256
+node,1242249939,Cafeteria in Krishnakanth Park,cafe,False,17.44138,78.43133
+way,1585513895,Café OneTen,cafe,False,17.47215,78.30506
+node,12601237442,Cake Cafe - mallampet,cafe,False,17.55623,78.36266
+node,3159027234,Cake Exotica,cafe,False,17.4373,78.44141
+node,14022778145,California Burrito,restaurant,True,17.42197,78.33707
+node,14063278751,California Burrito - Next Galleria Mall,restaurant,True,17.42873,78.45029
+way,256686042,Canteen,cafe,False,17.44066,78.48909
+node,5732474087,Canteen,restaurant,False,17.33639,78.2897
+node,6427367866,Capgemini,office,False,17.40368,78.33036
+way,356511728,CAPITAL RESTURANT,restaurant,False,17.36972,78.51397
+way,357047208,Captian Cook Resturant,restaurant,False,17.44177,78.46216
+way,1279292305,Cara Cara Hyderabad,restaurant,False,17.43694,78.39828
+node,13965391469,Casa Restaurant,restaurant,False,17.42627,78.32947
+node,6935457683,CELEBRATIONS,cafe,False,17.48009,78.47541
+node,5405045516,Celebrity prime developers,office,False,17.43703,78.36626
+way,40486935,Center for Cellular and molecular biology,office,False,17.4207,78.54182
+node,7025820907,Center for Organization Developement,office,False,17.44188,78.38965
+node,14455071692,Chaayos,cafe,False,17.46771,78.33523
+node,13965391471,Chai Buster,cafe,False,17.42577,78.32944
+node,13536912467,Chai Club,cafe,False,17.44143,78.49953
+node,13285248845,Chai Kings,cafe,False,17.44849,78.36013
+node,6126434685,Chai Party - Irani Chai,cafe,False,17.5279,78.48542
+node,6137324485,Chai Party Irani Cafe,cafe,False,17.52805,78.48542
+node,7043245719,Chai Point,cafe,True,17.44338,78.39171
+node,10171328916,Chai Point,cafe,True,17.44963,78.39195
+node,10806671042,Chai Point,cafe,True,17.49439,78.59675
+node,13715452798,Chai Point,cafe,True,17.49437,78.3927
+way,466833777,Chai Shai Bar,cafe,False,17.44032,78.48019
+node,6369867752,Chai village,cafe,False,17.44091,78.4432
+way,621792361,Chaitanya Banquet Hall,restaurant,False,17.48516,78.39075
+way,332095970,Chaitanya Food Court,restaurant,False,17.48518,78.39059
+node,7180156933,chaitanya food court,restaurant,False,17.48515,78.39059
+node,5405060691,Chak de restaurant,restaurant,False,17.43952,78.36387
+node,12854606944,chand fast food,restaurant,False,17.39534,78.5304
+node,6822126603,Chandini Family Dhaba,restaurant,False,17.51595,78.48006
+node,5931166341,Charcoal Bbq,restaurant,False,17.44753,78.39188
+node,12946439016,Charting Now Visual Data Solutions Private Limited,office,False,17.47866,78.56551
+way,357590918,chat bandhar,restaurant,False,17.33016,78.57777
+node,762995567,Chatees 36,restaurant,False,17.44195,78.4855
+node,9626951875,Chef's Bakers,restaurant,False,17.50964,78.31797
+node,7021303705,Chekhra Business Solutions Private Limited,office,False,17.45079,78.38545
+node,9918552428,Chick Blast,restaurant,False,17.49077,78.45149
+node,1224527813,Chicken kabab,restaurant,False,17.43915,78.36364
+node,2712655628,chikkadpally sro,office,False,17.41114,78.4887
+node,7836389745,Chikpet Donne Biriyani House,restaurant,False,17.49639,78.3589
+node,7113643285,Chillies Restaurant,restaurant,False,17.49772,78.3918
+node,891324851,Chilly's Restaurant,restaurant,False,17.442,78.48588
+node,7021303726,Chinatown,restaurant,False,17.44314,78.38792
+node,10279859237,Chinese Kitchen,restaurant,False,17.33345,78.5693
+node,13335598227,chirag arabian mandi,restaurant,False,17.50757,78.46386
+node,13715498350,Chitravindu,cafe,False,17.49481,78.39538
+node,2794485602,Chocolate Room,cafe,False,17.4392,78.39832
+node,626897013,choice hotel,restaurant,False,17.36887,78.48255
+node,7025820867,Choral Technologies,office,False,17.44018,78.39374
+node,12976261868,Churrolto,cafe,False,17.45654,78.3763
+node,14022778139,Churrolto,cafe,False,17.4232,78.3467
+way,331633267,Chutneys,restaurant,False,17.49637,78.39683
+node,513016922,Chutneys,restaurant,False,17.42633,78.4475
+node,2014860758,Chutneys,restaurant,False,17.44319,78.48001
+node,6208220791,Chutneys,restaurant,False,17.35313,78.54654
+node,6312938485,Chutneys,restaurant,False,17.42967,78.40961
+node,6760780819,Chutneys,restaurant,False,17.45261,78.38055
+node,7035236527,Chutneys,restaurant,False,17.43521,78.38694
+node,11358156634,Chutneys,restaurant,False,17.49631,78.39696
+node,7025820854,Ciclo Cafe & Bicycle Shop,cafe,False,17.4337,78.40434
+node,5257229421,Ciclo Café,cafe,False,17.43365,78.40473
+node,6917426913,CipherHub Solutions,office,False,17.42471,78.45212
+node,9924632185,City Cafe,cafe,False,17.4763,78.48263
+way,339702114,Cliff Cafe,cafe,False,17.45214,78.39259
+node,6847914738,Cloudtree Technologies,office,False,17.44369,78.43493
+node,1042239873,Club Jayabheri,restaurant,False,17.46048,78.37169
+node,817353890,Cocos,restaurant,False,17.42392,78.42477
+way,1465001200,coffee centre,cafe,False,17.40312,78.49638
+node,14107474771,Coffee Cup,cafe,False,17.45405,78.49729
+node,6481305276,Coffee Day,cafe,False,17.53665,78.38456
+node,7246803474,Coffee day,cafe,False,17.39441,78.43498
+node,2630309964,Coffee Food & Art,cafe,False,17.50173,78.55084
+node,11117599908,Coffee Maniac,cafe,False,17.42947,78.32548
+node,2579739895,Coffee Tree,cafe,False,17.49026,78.39287
+node,14369902379,CognitiveBotics,office,False,17.4333,78.38712
+node,4331819832,Cognizant,office,False,17.44706,78.35613
+node,7246498937,collabra technologies,office,False,17.48916,78.39287
+node,6847914868,Collection O 209 Sivarampalli (Galaxy Hotal),restaurant,False,17.32238,78.43064
+node,9918909849,Colors Family Dhaba,restaurant,False,17.4779,78.4727
+node,3009394901,Colruyt IT Consultancy India Pvt. Ltd.,office,False,17.44363,78.38156
+node,2964587944,Computer Sciences Corporation India Pvt.Ldt,office,False,17.44017,78.38014
+node,2963667812,Convergys,office,False,17.44436,78.37421
+way,1235253343,Conçu,cafe,False,17.4185,78.36428
+node,14144416901,Conçu,cafe,False,17.4224,78.43403
+node,6134655288,Coronation Cafe,cafe,False,17.40598,78.46524
+node,6209984886,Coronation Cafe,cafe,False,17.40632,78.46534
+node,10171328871,Cosa de Rosa,cafe,False,17.44769,78.39194
+way,1426461988,Cosmos Cafe,cafe,False,17.36354,78.54416
+way,340800630,Country Oven,restaurant,False,17.43038,78.43816
+node,5867186858,Country Oven,restaurant,False,17.43034,78.43816
+node,1885680325,Cream Stone,restaurant,False,17.42486,78.42203
+node,3388784598,cream stone,restaurant,False,17.49287,78.4045
+node,7180113797,cream stone,restaurant,False,17.49292,78.40443
+node,6690779940,Crown Cafe,cafe,False,17.39611,78.49637
+node,6758497456,Crown Hotel,restaurant,False,17.42056,78.50113
+node,7025820770,CSR IMPEX Private Limited,office,False,17.44506,78.40027
+node,7021303709,Ctrls Host,office,False,17.4514,78.38542
+node,14361525611,Cyber Seal Infosec Solutions Pvt. Ltd.,office,False,17.4933,78.40375
+way,68907571,Cyient,office,False,17.43753,78.38076
+node,12848231739,Cyient corporate office,office,False,17.40239,78.54588
+way,356200229,Cyient Ltd,office,False,17.43848,78.38024
+node,7244175920,Cyient Technologies pvt ltd,office,False,17.41189,78.37063
+way,356516843,Daffodils cafe,cafe,False,17.40377,78.51458
+node,14335421061,Dammam's Tea Stall,cafe,False,17.44779,78.34779
+node,6187870387,Dastarkhan,restaurant,False,17.40264,78.46147
+node,6822126608,Date With Soup Restaurant,restaurant,False,17.44248,78.43933
+node,12536226052,De Alphabet Hotel,restaurant,False,17.47505,78.5683
+node,4320884394,Deccan,restaurant,False,17.42916,78.45598
+node,7892309462,Deccan Elite Restaurant,restaurant,False,17.3462,78.41558
+node,2294789394,Deccan Orchid Restaurant,restaurant,False,17.4044,78.45509
+way,1043695034,delhi mitai vatika,restaurant,False,17.35083,78.47336
+node,6868660419,DELHI WALA SWEETS,cafe,False,17.45661,78.42259
+node,6594823490,Deli 9,restaurant,False,17.42417,78.34408
+node,2579745472,Delicacy,restaurant,False,17.49225,78.3937
+node,7088336247,Delicious Bakery,restaurant,False,17.35295,78.50714
+node,6390378856,Delicious Dosa,restaurant,False,17.36468,78.5259
+node,13045818868,Delicious Village,restaurant,False,17.44736,78.27866
+node,14492709796,Deloite Tower 3,office,False,17.44032,78.36824
+way,89918043,Deloitte,office,False,17.44824,78.37523
+way,89918045,Deloitte,office,False,17.44813,78.37584
+node,6633198227,Delta Technologies & Management Pvt Ltd,office,False,17.43898,78.38676
+node,7008880760,desert place,restaurant,False,17.49477,78.39829
+node,11747949473,Desi Chai Adda,restaurant,False,17.46962,78.36023
+node,7025820783,Desi Dhabha,restaurant,False,17.44585,78.39253
+node,9907852281,Desi Donne Biryani,restaurant,False,17.42433,78.45253
+node,14130010961,DevLogix,office,False,17.4045,78.46476
+node,7025820815,Dhanyatha Foods,restaurant,False,17.44984,78.39349
+node,7243983826,Dhivija's Take away,restaurant,False,17.41539,78.40868
+node,9611589944,Dhruva Space,office,False,17.43592,78.45635
+node,854960921,Diamond Point Hotel,cafe,False,17.46238,78.49095
+node,11601446167,Digital Mojo,office,False,17.41205,78.42013
+way,360200240,Digital Nirvana Information Systems Ltd,office,False,17.41773,78.45619
+node,2134523285,Dil Punjabi,restaurant,False,17.44129,78.39136
+node,6209876085,Dine Hill,restaurant,False,17.4052,78.45143
+node,4784090874,Dine o China,restaurant,False,17.43669,78.36682
+node,4729119789,Diner's Pavilion,restaurant,False,17.4428,78.35522
+node,7174406403,Diners Restaurant,restaurant,False,17.43865,78.45966
+way,558285168,Divis Labratories,office,False,17.43907,78.36853
+way,846888935,Divyasree Omega,office,False,17.45851,78.37278
+node,5405055429,DLF park,office,False,17.44751,78.35492
+node,11696546991,dlite shakes,cafe,False,17.35878,78.54231
+node,1435296177,Dolphin Hotel,restaurant,False,17.44998,78.53628
+node,5539124269,Domino's,restaurant,True,17.40693,78.59461
+node,12852312195,Domino's,restaurant,False,17.41267,78.46571
+node,12852246629,Domino's pizza,restaurant,False,17.39243,78.51058
+node,7168590392,Dominos's Pizza,restaurant,False,17.49317,78.40381
+node,6352370685,Dostea Chai Café,cafe,False,17.44149,78.39167
+way,356252775,Dot Labs Web Solutions Pvt Ltd,office,False,17.45637,78.37416
+way,514609443,Dr. Reddy's Laboratories Limited,office,False,17.54784,78.37632
+way,776404550,dr.ice cream,restaurant,False,17.53443,78.48889
+node,10836288173,Dragan Food Court,restaurant,False,17.37662,78.43141
+way,551247982,Drive N' Dine - Drive in Restaurant,restaurant,False,17.46335,78.36993
+node,5877511806,Driven Cafe,cafe,False,17.42197,78.33864
+node,7244246181,driveway,restaurant,False,17.36629,78.52135
+node,13637905412,Drogo Drones,office,False,17.44943,78.39203
+node,6822126558,Drunken Monkey,cafe,False,17.36784,78.52982
+node,3010475743,DTDC Couriers,office,False,17.4441,78.46943
+node,7021303677,Dts Services,office,False,17.45067,78.38736
+node,712859906,Dwaraka,restaurant,False,17.40547,78.46385
+node,7113634286,Dwaraka Restaurant,restaurant,False,17.49783,78.39158
+node,13415039401,Dwaraka Tiffins,restaurant,False,17.40566,78.51162
+node,5405059614,Dymes engineers pvt ltd,office,False,17.4458,78.36291
+node,7113766585,E Seva,office,False,17.45663,78.39818
+node,5539124266,Eagle Boyz Pizza,restaurant,False,17.40598,78.59138
+node,12852234055,Eagles pizza center,restaurant,False,17.40168,78.54522
+node,3008092655,Eat Central,restaurant,False,17.44127,78.38251
+node,5942847663,Eat Country Style,restaurant,False,17.44546,78.38624
+node,7244113094,Eat in peace,restaurant,False,17.36705,78.52175
+way,116035684,Eat Street,restaurant,False,17.42255,78.46525
+node,12852350346,Eat street,restaurant,False,17.42216,78.46527
+node,4790969321,Eat Well,restaurant,False,17.49179,78.39776
+node,7025820919,Eatsome,restaurant,False,17.4419,78.38819
+node,8939338789,Ebony - The Lounge Bar,restaurant,False,17.38947,78.31625
+way,79584076,Eenadu Office,office,False,17.41602,78.45725
+way,356180663,Eesavyasa Technologies Pvt Ltd,office,False,17.46561,78.43863
+node,7021303689,Ekincare (Aayuv Technologies Pvt Ltd),office,False,17.438,78.38748
+node,7021303616,Elearn Web Designing Course With Placement Hyderabad,office,False,17.43994,78.3849
+node,13965391470,Ellipaya Karam Express,restaurant,False,17.4262,78.3292
+node,6847914839,EMECS ENGINREERS,office,False,17.44692,78.4445
+node,13423220019,Emerald Mithai Shop,restaurant,False,17.42088,78.37924
+node,3784353141,Empala Hotel,restaurant,False,17.40462,78.4543
+node,7025820777,ENH iSecure Pvt Ltd,office,False,17.44539,78.39808
+node,1332279003,Enjoy Cafe,restaurant,False,17.48476,78.49726
+node,11447371960,EPIQ Systems,office,False,17.42258,78.34699
+node,11084969227,Erra Karam,restaurant,False,17.4361,78.41211
+way,1123874128,Eruvaka food zone,restaurant,False,17.49356,78.41074
+node,6288921960,eSKAR Technologies,office,False,17.48757,78.39494
+node,6893579787,Esplanade,restaurant,False,17.40622,78.39103
+node,10786592724,Euclid Innovations,office,False,17.45236,78.3628
+node,11266266642,Euclid Innovations,office,False,17.42296,78.33928
+node,11447371959,Evergent,office,False,17.4226,78.34709
+node,12410036601,F3 Café and Bistro,cafe,False,17.48726,78.54385
+node,12896161101,Facebook India,office,False,17.43246,78.37548
+node,7025820873,Fanista Advisors,office,False,17.44024,78.39327
+node,626897768,Farasha Cafe,cafe,False,17.36153,78.474
+node,7021303674,Fedele Info solutions India pvt ltd,office,False,17.43359,78.39229
+node,11447371962,Fedex ACC Hyderabad,office,False,17.42664,78.34042
+node,7246498934,Find logics software,office,False,17.48904,78.39293
+node,7021303681,Finexcore India Private Limited,office,False,17.44954,78.38611
+node,10718145771,Fire Water,restaurant,False,17.4479,78.37912
+node,3010475740,First Flight Couriers,office,False,17.44408,78.46992
+node,13476420601,First Source,office,False,17.4236,78.34466
+node,6246451485,Fisher Me,restaurant,False,17.47418,78.38771
+node,7025820746,Fission Labs,office,False,17.43489,78.40338
+node,7113998188,Fit food company,restaurant,False,17.42907,78.41824
+node,6257498485,Flavors,restaurant,False,17.45813,78.3715
+node,5942781129,Flechazo,restaurant,False,17.4465,78.38437
+node,11696701942,flechazo,restaurant,False,17.35965,78.54377
+node,9274990414,Fleetronix Systems,office,False,17.43732,78.36896
+node,11113377356,Foinix Digital Services,office,False,17.43783,78.30808
+way,355996195,Food court,restaurant,False,17.45382,78.33468
+way,1015403238,Food Garage Drive In,restaurant,False,17.34374,78.3238
+node,7244487828,Food on fire,restaurant,False,17.39521,78.43148
+node,7021303640,Foodie Resto,restaurant,False,17.44172,78.38529
+node,13279648101,Forget Me Not Cafe,restaurant,False,17.43748,78.3893
+node,1971369284,Four Seasons,restaurant,False,17.39694,78.42484
+node,6246440085,Freak Shake,cafe,False,17.45405,78.38296
+node,12536226094,Frenchie,restaurant,False,17.47442,78.56838
+node,12541130554,Frenchie,restaurant,False,17.4737,78.56951
+node,6822126495,Fresh And Honest Cafe Ltd,cafe,False,17.4853,78.39896
+node,7021303636,Friendknows Technologies Pvt Ltd,office,False,17.44195,78.38542
+node,11332747887,Fruzos,cafe,False,17.46964,78.36685
+node,6934838950,Fudzy,restaurant,False,17.44886,78.38912
+node,14498877582,Galaxy Cafe And Restaurant,restaurant,False,17.34471,78.53116
+node,7569540629,Ganesh Family Dhaba,restaurant,False,17.47912,78.51162
+node,3506878893,ganga jamuna hotel,cafe,False,17.44383,78.51759
+node,854960920,Garden Restaurant,restaurant,False,17.44186,78.49888
+node,10279728139,Gebbs Healthcare Solutions,office,False,17.44373,78.37384
+way,782005880,Genpact,office,False,17.48524,78.35878
+node,3404080921,Geosys Enterprise Solutions Pvt. Ltd.,office,False,17.43336,78.44871
+node,7025820883,Ghar Ka Khaana,restaurant,False,17.44043,78.39237
+node,8514821417,GHMC ANNAPURNA CENTER,restaurant,False,17.409,78.50886
+node,8514798391,GHMC ANNAPURNA FOOD CENTER,restaurant,False,17.39749,78.51214
+way,546498877,ginger spice restaurant,restaurant,False,17.4382,78.36625
+node,1275490936,Gingercourt,restaurant,False,17.44042,78.39351
+node,7021303624,Global Logic Technologies,office,False,17.44343,78.38651
+node,7085637779,GlobalLogic,office,False,17.44724,78.35603
+way,356244516,GlobalLogic Technologies,office,False,17.43744,78.40578
+node,14022778148,Globe Buffetio,restaurant,False,17.42402,78.3336
+node,8111012820,Goa grillz,restaurant,False,17.39736,78.37764
+node,3474702622,Godavari ruchulu,restaurant,False,17.43181,78.44684
+node,4670788289,Godavari Ruchulu,restaurant,False,17.41709,78.41228
+node,5743508530,Godavari Ruchulu,restaurant,False,17.40524,78.39142
+node,5793698165,Golconda Chef,restaurant,False,17.44557,78.39254
+node,7025820784,Golconda Chefs,restaurant,False,17.44624,78.39247
+way,356250946,gold and crew restaurant,restaurant,False,17.47152,78.47562
+node,6772788276,Gold Bawarchi,restaurant,False,17.42662,78.53173
+node,538425766,Golden Cave Restaurant,restaurant,False,17.43628,78.44494
+node,10262130736,Golden palace restaurant,restaurant,False,17.36385,78.42862
+node,1866948270,Golden Point,cafe,False,17.46778,78.50665
+node,6772788273,Golden Point,cafe,False,17.4231,78.51219
+node,6131962785,Golden Special Irani Chai,cafe,False,17.53122,78.48752
+node,7021303670,Golden Sun Technology Pvt Ltd,office,False,17.45098,78.38603
+node,1334686105,Good Luck Cafe,cafe,False,17.44133,78.44824
+node,6375069342,Good Will Hotel,cafe,False,17.50743,78.40767
+node,2466627233,Goodlands,restaurant,False,17.42527,78.53317
+node,6257475386,Google,office,True,17.45829,78.37227
+node,13611060532,Google Office,office,False,17.41747,78.3436
+node,3384194299,GOUSIA CAFE,cafe,False,17.46432,78.37592
+node,13702819101,Gowra Fountainhead,office,False,17.4438,78.38309
+way,1586368262,Gowra Palladium,office,False,17.43161,78.38193
+node,4499582389,Grand,restaurant,False,17.38826,78.47704
+node,6822126502,Grand Avighnaa,restaurant,False,17.5159,78.44722
+node,7576018686,Grand Bavarchi,restaurant,False,17.36931,78.51531
+node,3638804612,Grand Ma Bakery,cafe,False,17.41697,78.43848
+node,890303724,Grand Minerva,restaurant,False,17.41353,78.44501
+node,7021303733,Grand Spicy Bawarchi,restaurant,False,17.4447,78.38605
+node,5350186098,Grannies Millets and Grains,restaurant,False,17.48355,78.55749
+node,1341929876,Graylogic Technologies (P) Ltd,office,False,17.43682,78.51715
+node,2712709795,great deccan software,office,False,17.41564,78.49334
+node,2062730675,Green Bawarchi,restaurant,False,17.42995,78.42844
+node,2431749969,Green Bawarchi,restaurant,False,17.36804,78.55686
+node,3388949138,Green Bawarchi,restaurant,False,17.49363,78.40286
+node,9903987789,green bawarchi,restaurant,False,17.54104,78.394
+node,3979116713,green bawarchi restaurant,restaurant,False,17.36825,78.52561
+way,740700578,"Green Bawarchi Restuarant,Bachupally Road",restaurant,False,17.54103,78.39397
+node,10806671065,Green Bucket Biryani,restaurant,False,17.49688,78.59507
+node,4516712845,Greenland,restaurant,False,17.44338,78.44887
+node,7025820837,GreenStratos Consulting Private Ltd,office,False,17.43517,78.39247
+way,1043474631,GRIET College Canteen,restaurant,False,17.52037,78.36664
+node,9903794533,Grill,restaurant,False,17.51545,78.43969
+way,356180201,Grill 9,restaurant,False,17.4588,78.49973
+way,360822872,Grill 9,restaurant,False,17.44038,78.50786
+node,14242637923,Grill Affair Lebanese & Arabian,restaurant,False,17.31846,78.42829
+node,9788465128,Guidewell IT Private Limited,office,False,17.4919,78.39364
+node,7244059280,gulf bakers,restaurant,False,17.54203,78.49084
+node,1142653958,Gulf Restaurant,restaurant,False,17.46349,78.47344
+node,7246509983,guma gumalu,restaurant,False,17.49136,78.40728
+node,6029100806,Gundamma Gaari Ruchulu,restaurant,False,17.36673,78.53993
+way,147986651,GVK Biosciences Private Limited,office,False,17.39362,78.5476
+node,6935384866,Gvr infra technologies,office,False,17.44878,78.38937
+node,3943140439,habanero,restaurant,False,17.44799,78.37894
+node,12841239558,Haldiram's,restaurant,False,17.4004,78.55523
+node,6263697388,Hamza Restaurant,restaurant,False,17.40603,78.55591
+node,11773916556,Hangout,cafe,False,17.49227,78.40591
+way,357692529,Happy Tummy Hotel,restaurant,False,17.47027,78.53886
+node,889642289,Hard Rock Cafe,restaurant,True,17.4187,78.44861
+node,6213051887,Harika Tiffins & Snacks,cafe,False,17.42902,78.40525
+node,5994099284,Haritha Restaurant,restaurant,False,17.40374,78.46721
+way,356459249,Hashi,restaurant,False,17.43374,78.41747
+node,8921450263,Hashtag,cafe,False,17.37438,78.55269
+node,3010469787,Hatch Force,office,False,17.44363,78.46993
+node,3010475739,HatchStation,office,False,17.44364,78.46994
+node,889650690,Haveli,restaurant,False,17.43624,78.45712
+node,11099903505,HCL Technologies,office,False,17.44738,78.37129
+node,9903874812,Hderabad restaurant,restaurant,False,17.44191,78.43237
+node,10280159834,HDFC Mutual Life,office,True,17.42855,78.45522
+way,356548235,Heart Cup Coffee,restaurant,False,17.45971,78.3686
+node,3010475772,HeartCup Coffee,cafe,False,17.44405,78.46919
+node,10903291098,heathage food point,restaurant,False,17.33065,78.57399
+node,4920193221,Heavenz,cafe,False,17.39674,78.48473
+node,7021303728,Hi-Tech Bawarchi,restaurant,False,17.44305,78.38776
+node,6864399992,Hi-Tech Bawarchi Multi Cuisine Restaurant,restaurant,False,17.44376,78.3587
+node,12410053301,Hibacci - Asian Fusion Restaurant,restaurant,False,17.41922,78.44273
+node,1650424028,Hideout,restaurant,False,17.44021,78.39335
+node,1215750038,HighLand NonVeg,restaurant,False,17.46446,78.36711
+node,6187870385,Himalaya Cafe,cafe,False,17.39612,78.46256
+node,6935424689,himalayan bar and restuarant,restaurant,False,17.37434,78.54382
+node,11082456164,Hina J.K Point,cafe,False,17.45571,78.40915
+node,10279728140,Hindhuja Global Solutions,office,False,17.44738,78.35595
+node,9917006217,Hitech Bawarchi,restaurant,False,17.4412,78.39165
+node,7874934614,HOLY KITCHEN,restaurant,False,17.43328,78.42626
+node,7180147129,Hospital Canteen,restaurant,False,17.49003,78.40673
+node,5877747602,hostel mess,restaurant,False,17.25172,78.30533
+way,700187738,Hot Plate Family Restaurant,restaurant,False,17.41418,78.58547
+node,6208309285,Hotel Aadab,restaurant,False,17.38903,78.47059
+node,626896999,hotel ajwa,restaurant,False,17.36924,78.48231
+node,4981536922,Hotel Akshaya,restaurant,False,17.38464,78.48873
+node,8233700526,Hotel Akshaya,restaurant,False,17.3734,78.50228
+way,356179987,Hotel Amaravathi,restaurant,False,17.4615,78.50072
+node,1309296596,Hotel Astoria,cafe,False,17.40488,78.46756
+node,2354681432,Hotel Bhimas,restaurant,False,17.4072,78.3919
+way,355950444,hotel california,restaurant,False,17.52621,78.48534
+node,728861440,Hotel Fishland,restaurant,False,17.40496,78.46374
+way,627094416,Hotel Indu Deluxe,restaurant,False,17.40454,78.46731
+way,627094419,Hotel Kamat,restaurant,False,17.4043,78.46737
+node,13536912455,Hotel Marjaan,restaurant,False,17.43503,78.50364
+node,6822126487,Hotel Mourya's Restaurant,restaurant,False,17.43754,78.4405
+node,6693360854,Hotel New City Diamond,restaurant,False,17.39422,78.4407
+way,627094420,Hotel Panchsheel Pakwaan,restaurant,False,17.40398,78.46746
+node,7244487785,Hotel Paradise,restaurant,False,17.39415,78.44088
+node,7644477014,Hotel Persis Paradise,restaurant,False,17.4417,78.48743
+node,8107898995,HOTEL PM GRAND,restaurant,False,17.46235,78.47122
+node,11027534561,Hotel Sarovar,restaurant,False,17.4318,78.44684
+node,6208309185,Hotel Shezan,restaurant,False,17.38684,78.47209
+node,6061146775,Hotel Shubham Celebrations,restaurant,False,17.51334,78.44787
+node,7243946116,Hotel Sitara Grand,restaurant,False,17.49461,78.35441
+node,6133852986,Hotel Skylab Irani Chai Cafe,cafe,False,17.43596,78.51874
+way,357628456,Hotel Sohail,restaurant,False,17.37268,78.49906
+node,5994099485,Hotel Sukha Sagara,restaurant,False,17.40394,78.46788
+node,3523097051,Hotel Suprabhat,restaurant,False,17.41951,78.5406
+node,13227662862,Hotel Surabhi,restaurant,False,17.37415,78.41724
+node,7473072329,Hotel Surabhi Udupi Veg,restaurant,False,17.39863,78.56054
+node,6822126499,Hotel Surya,restaurant,False,17.55987,78.43858
+node,12538926485,Hotel Swagath grand,restaurant,False,17.47673,78.56396
+node,7088336244,Hotel Sweekar,restaurant,False,17.35298,78.50682
+node,4407583397,House of Dosas,restaurant,False,17.42352,78.42924
+node,2921645169,HSBC Group Service Centre,office,False,17.4413,78.38074
+node,7021303680,Hulk Logic,office,False,17.44687,78.38689
+node,9150847517,HummingBird Café,cafe,False,17.44046,78.39743
+node,626897256,Husnain hotel,restaurant,False,17.36783,78.48293
+node,7025820814,HutK Restaurant,restaurant,False,17.45156,78.39368
+node,4187283992,Hyder Cafe,cafe,False,17.3658,78.48076
+node,6259475085,hyderabad host,restaurant,False,17.44174,78.3967
+node,513010279,Hyderabad House,restaurant,False,17.4263,78.43827
+node,767999210,Hyderabad House,restaurant,False,17.26005,78.38692
+node,13208186038,Hyderabad House,restaurant,False,17.42838,78.45167
+node,2706495174,Hyderabad Restaurant,restaurant,False,17.4363,78.43259
+node,5291150521,Hyderabad Spice,restaurant,False,17.44135,78.39651
+node,8386481816,Hyderabad spice,restaurant,False,17.51853,78.3965
+node,6036830618,Hyderabadi dawat,restaurant,False,17.4498,78.36355
+node,10790345914,Hyderama,restaurant,False,17.43129,78.3712
+node,14489282772,Hyse,cafe,False,17.45221,78.38216
+node,7025820766,IBRAND,office,False,17.44586,78.40203
+node,9961091604,ICAR indian institute of millets research,office,False,17.32081,78.39588
+node,649056266,Icecream Club,restaurant,False,17.45416,78.49817
+node,4614310918,ICICI direct,office,False,17.44019,78.48171
+node,13706969792,ICL Fincorp Secunderabad,office,False,17.44209,78.48777
+node,7021303615,ICS Tech Service Pvt Ltd,office,False,17.43969,78.38547
+node,7244117120,idea,office,False,17.40516,78.51559
+node,7244140150,Idea Store,office,False,17.5284,78.26656
+way,1590913943,IDEAL KITCHEN,restaurant,False,17.52814,78.39485
+node,1520935382,IGSA Labs,office,False,17.41082,78.54331
+node,13123278412,IGURU,restaurant,False,17.41814,78.37522
+way,183537540,IICT Quarters,office,False,17.41836,78.54613
+node,3218374885,Ikeva Hyderabad,office,False,17.41413,78.44892
+node,6652622285,Imperial Multicusine Restaurant,restaurant,False,17.36351,78.50318
+node,6697930152,Imroze Cafe,cafe,False,17.43428,78.4458
+node,6414144247,Indi Chai,restaurant,False,17.40761,78.39014
+node,7246564074,Indian cafe,cafe,False,17.34797,78.54756
+way,740780519,Indian Institute Of Technology,office,False,17.42251,78.54035
+node,890308905,Indijoe,restaurant,False,17.41514,78.44936
+node,7023081189,Indira veg non veg,restaurant,False,17.41383,78.45369
+way,252724838,Indu Aranya,office,False,17.36566,78.58489
+way,356175873,Industrial cafe,cafe,False,17.49136,78.43943
+node,7021303691,Infinus Capital Management Pvt Ltd,office,False,17.4377,78.38553
+node,7025820781,Inforaise Technologies Pvt Ltd,office,False,17.44535,78.39807
+node,11101235047,Infrability IT Solutions,office,False,17.42268,78.38134
+node,7025820898,Ingresos Technologies,office,False,17.44159,78.3904
+node,7025820832,Inner Chef,restaurant,False,17.4493,78.3911
+node,7021303650,InteGen IT Services Pvt. Ltd.,office,False,17.44992,78.38747
+node,11422576652,Intelligent Transpotation System Planners & Engineers,office,False,17.44316,78.37277
+way,661184529,International Crops Research Institute for the Semi Arid Tropics,office,False,17.51223,78.27813
+way,1458977642,International Crops Research Institute for the Semi Arid Tropics,office,False,17.50031,78.26258
+node,9773299678,Internet Marketing Services in Hyderabad | Book a service,office,False,17.44571,78.37619
+node,12848215562,intouch ops,office,False,17.40225,78.54591
+node,5778805029,InventBird Pvt Ltd,office,False,17.44896,78.38757
+node,11993246269,"Ion Digital Zone CVK Infrastructure,Near coca cola factory,opp jubliant food",office,False,17.4559,78.55724
+node,11993257569,iON Digital Zone iDz2,office,False,17.44705,78.57172
+node,11993261570,"iON Digital Zone iDz2,Mallapur,Secunderabad",office,False,17.44727,78.57178
+node,11993260572,"iON Digital Zone, iDZ Karmanghat",office,False,17.34391,78.53669
+node,11993252069,"iON Digital Zone, iDZ L.B.Nagar",office,False,17.34433,78.5491
+node,11993260573,"iON Digital Zone, Old Alwal",office,False,17.50682,78.49768
+node,11993267169,"iON Digital Zone,Hayath Nagar Rd,Arunodhaya Nagar",office,False,17.33173,78.59024
+node,626896986,iqbal hotel,restaurant,False,17.36919,78.48195
+way,1416994348,IRA Kitchen and Bar,restaurant,False,17.45437,78.2843
+node,13022908098,IRA Kitchen and Bar,restaurant,False,17.45435,78.2843
+node,6372463303,irani,cafe,False,17.37251,78.54425
+node,3507964234,Irani hotel,cafe,False,17.39359,78.52224
+node,13285248850,Iron Hill Cafe,cafe,False,17.44805,78.36116
+node,13196312447,Isabel,cafe,False,17.44411,78.3848
+node,5973773086,Istanbul authentic doner kebab,restaurant,False,17.39682,78.42386
+node,10774569822,IT,office,False,17.40008,78.55585
+node,1891041167,ITC Kakatiya,restaurant,False,17.43252,78.45742
+node,6633197605,ITC Kohenur,restaurant,False,17.4324,78.38549
+node,14489282766,Itihaas,restaurant,False,17.48339,78.39008
+way,356229281,Ivy - Pool Side Bar,restaurant,False,17.38957,78.31696
+node,7025820834,Izetta IT Solutions,office,False,17.45114,78.39086
+node,11343121738,Jack & Jill,cafe,False,17.49521,78.54439
+node,11358156620,"Jain Kitchen, Pure Vegetarian Restaurant",restaurant,False,17.49001,78.37232
+node,3490944915,Jaini pvt ltd.,office,False,17.45812,78.3717
+node,2843585223,Jalakanya Hotel,cafe,False,17.50436,78.4158
+way,356234471,Jamun Hyderabad,restaurant,False,17.43404,78.41529
+way,576861388,Jarus Technologies,office,False,17.46174,78.58743
+node,11460511433,JDM Punjabi Dhaba,restaurant,False,17.42028,78.34796
+way,356229451,Jewel of Nizam,restaurant,False,17.38868,78.3162
+way,331213192,JNTUH - CANTEEN,cafe,False,17.49423,78.39277
+node,8990527620,Joint-Al-Mandi,restaurant,False,17.48252,78.55142
+node,6461024946,Jonathan`s Kitchen,restaurant,False,17.42409,78.34717
+node,7097203033,Joveo,office,False,17.45347,78.36995
+way,357589514,Joy cafe,cafe,False,17.36974,78.53979
+node,7244256677,JP Morgan,office,False,17.44332,78.3743
+node,6501447999,JRD Interiors India Private Limited,office,False,17.448,78.35996
+node,6213051886,Jubilee Hills Peddammathalli Mess,restaurant,False,17.429,78.40517
+node,13088224018,juices and fast food,restaurant,False,17.44114,78.35886
+node,5409224603,Just Bake,cafe,False,17.40387,78.5147
+node,14051979366,Just Bake,cafe,True,17.36833,78.57671
+node,9748215760,JusyLife,restaurant,False,17.4053,78.51567
+way,68883439,JVP,office,False,17.43948,78.37857
+node,5418049576,jyothi restaurant,restaurant,False,17.5134,78.46142
+node,4431207291,Kabab,restaurant,False,17.40129,78.48855
+node,6865920697,Kabab house,restaurant,False,17.42258,78.54573
+node,4417155890,Kabab restaurant,restaurant,False,17.40129,78.48858
+node,5459525615,Kafe Tirupati,restaurant,False,17.44161,78.39143
+node,5259994123,Kaficko,cafe,False,17.42466,78.41012
+way,1489792397,Kahani Cafe,cafe,False,17.35679,78.5589
+node,13657608396,Kahani Cafe,cafe,False,17.35673,78.55903
+node,5467328880,Kalinga's Kitchen,restaurant,False,17.44694,78.39171
+way,1015403237,Kamadhenu Veg,restaurant,False,17.34513,78.32513
+node,889674219,Kamath Hotel,restaurant,False,17.44087,78.49712
+node,6935208973,Kapston,office,False,17.45013,78.38699
+node,13198367701,Karachi Bakery,restaurant,False,17.44223,78.35686
+node,14107474775,Karachi Bakery and Cafe,cafe,False,17.45414,78.49754
+node,10718148977,Karachi Cafe,cafe,False,17.44156,78.37673
+node,7015780388,Karma Kaapi,cafe,False,17.4483,78.63687
+node,894082498,Karvy,office,False,17.41493,78.4463
+node,6935240991,Karvy,office,False,17.44977,78.38709
+node,7248877417,Karvy,office,False,17.42186,78.33281
+node,6390378855,kaveri curry point,restaurant,False,17.36489,78.52572
+node,14409797565,Kazqat Kins,office,False,17.39948,78.44625
+node,10012906424,KC Overseas Education,office,False,17.36932,78.51503
+node,7025820820,Kclink Technologies Pvt.Ltd,office,False,17.4489,78.39175
+node,13423220018,Keshav Reddy Sweets,restaurant,False,17.42004,78.3797
+node,4576382091,KFC LB Nagar,restaurant,False,17.34589,78.55242
+node,4826996023,Khan Saab,restaurant,False,17.41858,78.44877
+node,6652949191,Khan Saheb,restaurant,False,17.4055,78.4518
+node,6208309186,Khan-e-Khaas,restaurant,False,17.40261,78.46131
+node,11358156629,Khandani Rajdhani,restaurant,False,17.48405,78.38926
+node,2466615436,Kim Fung,restaurant,False,17.42851,78.52848
+way,776650228,King's Arabian mandi,restaurant,False,17.35461,78.37939
+node,12541130551,Kings Briyani,restaurant,False,17.47376,78.56948
+node,9369819267,Kings palace,restaurant,False,17.4654,78.56206
+node,7244487791,King’s Restaurant,restaurant,False,17.39361,78.44274
+node,12257749405,kismath kerala Restaurand,restaurant,False,17.39847,78.40056
+node,7027716895,Kitchen 007,restaurant,False,17.44992,78.39491
+node,2352087835,Klaxon IT Pvt Limited,office,False,17.40618,78.43881
+node,7849753327,KLR Vertex,office,False,17.45615,78.37579
+node,9903904322,Kodi kura chitti gari,restaurant,False,17.49723,78.39418
+node,1003619299,Kokam kitchen,restaurant,False,17.40382,78.39071
+node,11460177689,Kokapet Restro and Kitchen,restaurant,False,17.39641,78.33632
+node,13965391467,Konaseema Ruchulu,restaurant,False,17.4266,78.32926
+node,7021303727,Krazy Chef,restaurant,False,17.44314,78.38775
+node,12972172341,Krishna Godavari Ruchulu,restaurant,False,17.49462,78.34819
+node,7025820842,Krishna's Kitchen,restaurant,False,17.4358,78.39469
+node,6829520560,krishnalLogic Technologies,office,False,17.44724,78.35562
+node,10790483073,Krishnapatnam,restaurant,False,17.42994,78.41131
+node,14022778149,Kritaa Nagar,restaurant,False,17.42409,78.33351
+node,8990530850,Krithunga Restaurent,restaurant,False,17.47674,78.56286
+node,11420436685,Kritugua,restaurant,False,17.42837,78.45529
+node,6246439585,Kritunga,restaurant,False,17.45148,78.39378
+node,6255308286,Kritunga,restaurant,False,17.49559,78.39928
+node,6372252254,kritunga,restaurant,False,17.36799,78.54022
+node,6934778615,kritunga,restaurant,False,17.37625,78.54339
+node,6955225188,Kritunga,restaurant,False,17.343,78.55547
+node,7246516893,Kritunga,restaurant,False,17.49418,78.4049
+node,13965391449,Kritunga,restaurant,False,17.42648,78.33006
+node,7002852818,Kritunga Restaurant,restaurant,False,17.49535,78.32244
+node,7025820751,Kritunga Restaurant,restaurant,False,17.44084,78.39124
+node,9527714603,Kritunga Restaurant,restaurant,False,17.495,78.35679
+node,11015778137,Kritunga Restaurant,restaurant,False,17.42697,78.4582
+node,10314279709,Kshatriya Foods,restaurant,False,17.43917,78.39794
+node,6554645160,L&T Construction,office,False,17.42107,78.45918
+node,5004970204,La McLean India Pvt. Ltd.,office,False,17.44254,78.38715
+node,4784090873,Labonel fine baking,cafe,False,17.43686,78.36657
+node,7113996685,Laiba's cafe,cafe,False,17.43148,78.42601
+node,7796335942,Lake view bar & restaurant,restaurant,False,17.49919,78.40812
+node,4676142991,Lakshmi Priya Restaurant,restaurant,False,17.4173,78.4125
+node,4375736010,Lampex Electronics Limited,office,False,17.48135,78.41286
+node,7021303706,Lamtuf Plastics Limited,office,False,17.45086,78.38545
+node,7025820913,Lassi Bistro,restaurant,False,17.44171,78.38848
+node,7004557287,Lassi Shop,cafe,False,17.35469,78.47288
+node,7168572262,Lassi shop,restaurant,False,17.49261,78.40225
+node,7860471142,Lassi Shop,cafe,True,17.49758,78.358
+node,8110990943,Laxman ki bandi,restaurant,False,17.37868,78.46404
+way,773812175,Laxmi Infobahn,office,False,17.40697,78.32375
+way,758927127,laya,restaurant,False,17.39983,78.53971
+way,1076262691,laya restaurant,restaurant,False,17.39996,78.53932
+way,356234447,Le Vantage Cafe Bar,cafe,False,17.43008,78.41779
+node,6427367875,Legato,office,False,17.40425,78.33041
+node,8733967934,Legato Health,office,False,17.40403,78.33119
+node,13100785232,Leons burgers and wings,restaurant,False,17.50283,78.47721
+node,7021303630,LIC Housing Finance Office,office,False,17.44239,78.38721
+node,2710626246,Limra Shawarma,restaurant,False,17.39675,78.42405
+node,5644406041,Limrah Tea & Snaks,cafe,False,17.35688,78.43995
+node,10849248414,Linkfields Innovations Private Limited,office,False,17.44399,78.38315
+node,3638711628,Little Italy,restaurant,False,17.41603,78.41682
+node,7021303690,Logic Planet IT Services Pvt Ltd,office,False,17.43805,78.3875
+node,9903919154,lucky,restaurant,False,17.42005,78.51689
+node,5608451367,Lucky Arabian Mandi,restaurant,False,17.42015,78.51666
+node,728328520,Lucky Hotel,cafe,False,17.40446,78.46434
+node,6372374345,lucky restaurant,restaurant,False,17.34371,78.50679
+node,6485323329,Lucky Restaurant,restaurant,False,17.44062,78.39309
+node,8386499083,Lucky Restaurant,restaurant,False,17.49964,78.36171
+way,680561235,LUCKY RESTURANT,restaurant,False,17.36547,78.55756
+node,8066278048,Lucky Resturant,restaurant,False,17.36549,78.55751
+node,8387157866,Luckys,restaurant,False,17.39448,78.51066
+node,5608454992,Luckys Biryani - PadmaraoNagar,restaurant,False,17.42007,78.51683
+way,360462644,Lush Cafe | By the Lake,cafe,False,17.43646,78.39199
+node,5873950223,M R C Chicken Dum Biryani,restaurant,False,17.48516,78.38901
+node,6935617664,M.S Biryani Point,restaurant,False,17.4425,78.56611
+node,8107755744,M/s. Grills N Chills,restaurant,False,17.44422,78.43284
+node,7025820886,Madhapur Bawarchi,restaurant,False,17.44072,78.3925
+node,6261536395,Madhura,restaurant,False,17.48671,78.38578
+node,6261508385,Madhura Mexican Fried Chicken,restaurant,False,17.48558,78.38809
+way,340235296,Madhushala,restaurant,False,17.42993,78.43171
+node,626897451,madina hotel,restaurant,False,17.36855,78.47591
+node,13287712051,Madina Hotel,restaurant,False,17.45107,78.36899
+node,14445687718,Madras Filter Cafe,cafe,False,17.4328,78.50304
+way,753231497,Madura Indian Fusion Restaurant,restaurant,False,17.45087,78.39668
+node,4713368292,Maha Lakshmi Family Dhaba,restaurant,False,17.49479,78.33088
+node,8110994555,Mahalaxmi tiffins,restaurant,False,17.38084,78.46389
+node,2875118608,Maharaja Chat,restaurant,False,17.44086,78.3966
+node,7244017401,Mahati restaurant,restaurant,False,17.37133,78.57109
+node,12096914776,Mahaveer Balaji Family Dhaba,restaurant,False,17.46333,78.48372
+node,9918495806,Mahesh Tiffin Center,restaurant,False,17.50793,78.42995
+node,3159028270,Mainland China,restaurant,False,17.45061,78.38087
+node,2580734986,Maitree Cafetaria,cafe,False,17.42396,78.52618
+node,7246498944,makers of milkshake,cafe,False,17.48719,78.39148
+node,349018446,Malgudi Restaurant,restaurant,False,17.48468,78.38993
+node,12972335837,Mamagoto,restaurant,False,17.45802,78.37293
+node,1971368294,Mandar,restaurant,False,17.39728,78.42466
+node,6693360861,Mandar Fast Food,restaurant,False,17.38886,78.45548
+node,12538717578,Mandi,restaurant,False,17.47642,78.56698
+node,10280159817,Mandi 36,restaurant,False,17.41531,78.44989
+node,9924632184,Mandi chaloo,restaurant,False,17.4764,78.48194
+node,14242632675,Mandi King Prestige Arabian,restaurant,False,17.3185,78.42832
+node,6409579586,Mandi@36,restaurant,False,17.43073,78.40783
+node,5826347075,ManiChandana Restaurant,restaurant,False,17.44142,78.35988
+node,11736399718,Manjeera trinity corporate,office,False,17.48926,78.39267
+node,2550415995,Manpasand Veg restaurant,restaurant,False,17.44194,78.35937
+node,8354338133,Mantravy Online Services,office,False,17.45195,78.39391
+way,342033187,Mantri Cosmos,office,False,17.42355,78.33987
+node,8387157890,Manus Kitchen,restaurant,False,17.42377,78.546
+way,782300587,MAQ Software,office,False,17.44652,78.36891
+node,2706495852,margi hotel,restaurant,False,17.43657,78.43393
+way,356555646,Marjan hotel,cafe,False,17.39547,78.45499
+node,12972335835,Maryada Ramanna,restaurant,False,17.45811,78.37156
+node,13476420501,Mass Mutual Building,office,False,17.42334,78.3454
+node,7473080338,Master Chef,restaurant,False,17.3988,78.56053
+node,8110979060,Master Kabab,restaurant,False,17.45532,78.44776
+node,6582353398,Masthanamma Canteen,cafe,False,17.42112,78.56478
+node,7021303667,Maventus Software Technologies Private. Ltd.,office,False,17.43719,78.39457
+node,6220440487,Max Bhupa Insurance,office,False,17.4063,78.45125
+way,356179537,Mayabazar,restaurant,False,17.46099,78.50075
+node,7560666273,Mayabazar Restaurant,restaurant,False,17.46099,78.50077
+node,12538926492,Maythri Hotel,restaurant,False,17.47661,78.56438
+way,1161973357,Mayur Tiffins,restaurant,False,17.49135,78.40726
+node,8386260416,Mayuri Restaurant,restaurant,False,17.51597,78.39645
+node,4531956291,Mc Domino's,restaurant,False,17.34267,78.55596
+node,8465488368,Mc Donalds,restaurant,False,17.51564,78.48087
+node,10718145768,McCafé,cafe,True,17.44808,78.37907
+node,9370052905,Mcdonals.(Mcd),restaurant,False,17.47719,78.56481
+node,11082688354,Mdina Hotel And Cafe,restaurant,False,17.45354,78.40907
+node,7025820831,Medintu Health Solutions Pvt. Ltd.,office,False,17.45077,78.39151
+node,7021303703,Medisis info,office,False,17.45109,78.38544
+node,7244140128,Meeraj Bawarchi,restaurant,False,17.52906,78.26528
+way,1186765004,Meghana's Biryani,restaurant,False,17.49656,78.45347
+way,355678258,mehfil,restaurant,False,17.4989,78.38999
+way,356283222,Mehfil,restaurant,False,17.45144,78.38174
+way,357102666,Mehfil,restaurant,False,17.39867,78.49346
+way,357440119,Mehfil,restaurant,False,17.40121,78.57312
+way,903251726,Mehfil,restaurant,False,17.36292,78.42842
+node,3201283510,Mehfil,restaurant,False,17.31646,78.44903
+node,4670741589,Mehfil,restaurant,False,17.41451,78.39422
+node,5518037581,Mehfil hotel,restaurant,False,17.3987,78.49358
+node,10836288178,Mehfil Mandi House,restaurant,False,17.37651,78.42967
+node,6822126650,Mehfil Restaurant,restaurant,False,17.36809,78.52193
+node,10279842268,Mehfil Restaurant,restaurant,False,17.42718,78.45244
+node,13140816146,Melbourne Fried chicken,restaurant,False,17.42916,78.44994
+node,5515637839,Melting pot,restaurant,False,17.44141,78.38129
+node,2963757515,Meta,office,False,17.43678,78.38409
+way,331634059,metro paradise,restaurant,False,17.49879,78.39022
+node,10279481522,Mezban Hotel,restaurant,False,17.36066,78.44096
+node,11447353970,Microchip Hyderabad,office,False,17.40085,78.33845
+node,14022778141,Microsoft,office,False,17.42686,78.3407
+way,543748700,Microsoft Building 1,office,False,17.43252,78.34352
+way,543748701,Microsoft Building 2,office,False,17.43154,78.34291
+way,543748702,Microsoft Building 3,office,False,17.42954,78.3409
+node,12536226096,midhunam Resturant,restaurant,False,17.47428,78.56848
+node,2835235995,Midland bakery,restaurant,False,17.45076,78.4245
+node,14143947801,"Milano Ice cream, Jublee Hills",restaurant,False,17.42658,78.40726
+node,2403426783,Minerva,cafe,False,17.43725,78.44599
+node,3554603085,Minerva,restaurant,False,17.45947,78.36595
+node,613410619,Minerva Coffee House,cafe,False,17.40131,78.48538
+node,817354361,Minerva Coffee Shop,restaurant,False,17.42896,78.45572
+node,5942734591,Minevera Coffee Shop,cafe,False,17.44616,78.38466
+way,966236043,Mist - Poolside Kitchen,restaurant,False,17.38971,78.31693
+node,5708141633,MLRIT canteen,restaurant,False,17.59449,78.44188
+way,758940800,Modern Hotel,restaurant,False,17.48005,78.58049
+node,13285248840,Mojo Pizza,restaurant,False,17.44849,78.35884
+way,265428993,moksh banquets,restaurant,False,17.42969,78.48717
+node,7025820859,Moldtek Technologies,office,False,17.43503,78.404
+way,356176894,Momadia Shawarma,restaurant,False,17.47611,78.41306
+way,356021831,Monginis Cake Shop,cafe,False,17.49504,78.34799
+node,5608417022,Monkeys Island - Drive In,restaurant,False,17.41209,78.61304
+node,8866661348,Moon Bean Cafe bar,cafe,False,17.36906,78.51643
+node,7025820874,Morning Dew,restaurant,False,17.44043,78.39347
+node,4518702940,Mother Dairy,office,False,17.33879,78.61603
+node,3010587655,Mother India,cafe,False,17.46217,78.49138
+way,89914117,Motorola,office,False,17.44792,78.37714
+node,7021303692,Mphasis Ltd,office,False,17.43742,78.38541
+way,1027661425,Mr Mandi,restaurant,False,17.40855,78.59864
+node,9473832883,MR MANDI,restaurant,False,17.40853,78.59865
+way,355962356,Mr Monk,cafe,False,17.51207,78.51313
+node,7243983824,MRCB  Restaurant,restaurant,False,17.41356,78.40403
+node,5826364860,MREC Canteen,restaurant,False,17.55945,78.45242
+way,343856415,mrect canteen,cafe,False,17.56212,78.45519
+node,11084918128,Mubarak Cafe And Restarunt,cafe,False,17.44688,78.42322
+node,5883774727,Mudita,restaurant,False,17.40558,78.39132
+node,6209973186,Mugal Resturant,restaurant,False,17.40674,78.46408
+way,361380637,Mujtaba Grills,restaurant,False,17.45727,78.49563
+node,10171328869,Mukka Mudda,restaurant,False,17.45014,78.39189
+node,3509608990,mukram hotel,restaurant,False,17.39339,78.52105
+way,1465001194,Multi Cuisine Restaurant baghlingampally,restaurant,False,17.39753,78.49791
+node,7016789694,Mumtaz,cafe,False,17.3631,78.47736
+node,5608451368,Mumtaz Restaurant,restaurant,False,17.41994,78.51651
+node,5578115622,"Murthy & Manyam , Architect and Engineers",office,False,17.41279,78.45161
+node,7025820810,Mustard,restaurant,False,17.43698,78.38914
+way,357969398,muthoot finance,office,False,17.37228,78.54326
+node,2817361201,Muthoot Finance,office,False,17.38645,78.44009
+node,5942783246,Muthoot Finance,office,False,17.44607,78.38614
+node,10903338003,muthoot finance,office,False,17.32938,78.58024
+node,13208170223,Muthoot Finance,office,True,17.45831,78.43262
+node,13436947536,Muthoot Finance,office,True,17.36502,78.39563
+node,6776351525,Muthoot Fincorp,office,False,17.42226,78.51679
+node,11118318006,Muthoot Fincorp,office,False,17.3933,78.53695
+way,722762635,MVSR Canteen,restaurant,False,17.2808,78.53917
+node,6131962786,My Friend’s Irani Chai,cafe,False,17.4992,78.47719
+node,5485690539,Mysore Cafe,restaurant,False,17.4076,78.47689
+node,538425769,Mythri Restaurant and Bar,restaurant,False,17.43705,78.44465
+node,6667973185,Mythriis Consulting Private Limited,office,False,17.48782,78.4001
+node,9731704308,N S Pizza Hub,cafe,False,17.42364,78.50772
+node,10790477557,Naatu,restaurant,False,17.42997,78.41103
+node,12536226041,Naga Bhushana Mess,restaurant,False,17.47392,78.57028
+node,12538717585,Naga Bhushana Mess,restaurant,False,17.47392,78.57028
+node,7021303735,Naidu Gari Ruchulu,restaurant,False,17.44951,78.38545
+node,6575273087,Naksathra Family Restaurant,restaurant,False,17.40779,78.58635
+node,1038397980,Nakshatra,restaurant,False,17.44098,78.488
+node,7021303737,Nala Bhimas Restaurant,restaurant,False,17.4349,78.39375
+node,889676523,Nanking,restaurant,False,17.4422,78.49034
+node,8386167910,Nanking CR,restaurant,False,17.45403,78.49874
+node,3943151562,Napasang restaurant,restaurant,False,17.4415,78.3596
+node,1271894842,Nartaki Cafe,cafe,False,17.49435,78.51293
+node,6693360858,Naseeb Kalyani Biryani,restaurant,False,17.39399,78.44268
+way,404526963,National Remote Sensing Centre,office,False,17.46708,78.44906
+way,459277537,Nature's Hub,restaurant,False,17.35325,78.33771
+node,7021303695,NavBharath Gas Company Pvt Ltd,office,False,17.43502,78.3926
+node,10902969261,navya millets,restaurant,False,17.33023,78.57559
+node,7244059226,nawabs dine,restaurant,False,17.54289,78.49212
+node,626897404,Nayab Hotel,restaurant,False,17.36953,78.47686
+node,11736410527,Nayudu Gari Kunda Biriyani,restaurant,False,17.49405,78.3944
+node,7025820817,NCentric Technologies India pvt ltd,office,False,17.44982,78.39256
+node,7021303697,NCR Corporation India Pvt Ltd,office,False,17.43766,78.3855
+node,6758497452,Nebraska Hotel,cafe,False,17.40834,78.51444
+node,10178228307,Nectar Kitchen & Bar,restaurant,True,17.43845,78.39903
+node,2964578879,Ness Technologies,office,False,17.44473,78.38048
+node,626897179,new ali cafe,cafe,False,17.36771,78.48571
+node,6822126589,New Banjara Cafe,cafe,False,17.46945,78.42208
+way,355879266,new bawarchi restaurant,restaurant,False,17.53034,78.48537
+node,626897364,New Grand Restaurent,restaurant,False,17.37457,78.47601
+node,6187870785,New Nilofer,cafe,False,17.3996,78.46292
+node,6700697489,New Sagar Restaurant & Bakers,restaurant,False,17.51454,78.44698
+way,116079893,Nexiilabs,office,False,17.4467,78.37645
+node,8129902419,NextBillion.ai,office,False,17.43786,78.38773
+node,2710767846,NFC,cafe,False,17.49305,78.40946
+node,7508813778,Niagara Hotel,restaurant,False,17.37761,78.49113
+node,2052610437,Nilofer Cafe,cafe,False,17.3996,78.46271
+node,13906515288,Niloufer,cafe,False,17.4343,78.37703
+node,6187870386,Niloufer Bakery,cafe,False,17.4006,78.46285
+node,7025820807,Nimbu Tech Systems,office,False,17.43429,78.39333
+node,2710929650,Nimrah,cafe,False,17.36139,78.47429
+node,11690820970,nio o nine,cafe,False,17.36018,78.54408
+node,1883475067,Noodles King,restaurant,False,17.43021,78.44188
+node,9913283290,Nordic Semiconductor ASA,office,False,17.45243,78.36913
+node,6581444879,Nova Banquet Hall,restaurant,False,17.41617,78.56575
+way,558351785,Novartis,office,False,17.43503,78.38139
+node,2962951966,Novartis Healthcare Pvt. Ltd.,office,False,17.43678,78.38155
+node,6710912131,NR Anand Tiffins,restaurant,False,17.44173,78.49909
+way,753250955,NRSC Outreach Facility,office,False,17.52215,78.44482
+node,7038115787,NRSC Outreach Facility,office,False,17.52208,78.44481
+node,5596259555,NSL Arena Towers;IKS health care,office,False,17.40209,78.54611
+node,7027716890,Nucleus,office,False,17.44836,78.39838
+node,9961457545,Nutrihub,office,False,17.32154,78.39635
+node,7021286921,Oakton consulting technology,office,False,17.43398,78.40586
+node,8909248520,Oh My Grill,restaurant,False,17.44224,78.43235
+node,11597374603,Oh! Calcutta,restaurant,False,17.45281,78.3803
+node,3249987884,Ohri's,restaurant,False,17.43244,78.46443
+node,7248877416,Ohri's Nautankigalli,restaurant,False,17.44465,78.37673
+node,2590035130,Ohri's Restaurant,restaurant,False,17.4355,78.45773
+node,2352108916,Ohris,restaurant,False,17.40834,78.43902
+node,349270034,Olive Garden,restaurant,True,17.44503,78.38597
+node,4729118789,Olive Kitchen,restaurant,False,17.44276,78.35571
+node,4614311148,Om Siddhi Vinayak Tiffin Centre,restaurant,False,17.44059,78.48206
+node,7025820765,Omega IT Professionals Pvt Ltd,office,False,17.43859,78.39525
+node,5695960522,Omer hotel,restaurant,False,17.33199,78.49056
+way,960681062,One Drive In,restaurant,False,17.43444,78.41314
+way,331631419,One Place,restaurant,False,17.49577,78.40042
+node,6581371225,One Stop Insurance Investment Solutions,office,False,17.42367,78.5673
+node,11447371961,OnePlus,office,False,17.42284,78.34698
+node,10280159819,Onesta Pizza,restaurant,False,17.41517,78.45017
+node,7021303730,Onesta Restaurant,restaurant,False,17.44926,78.38582
+node,7021303710,OnexSoftech Private limited,office,False,17.45171,78.38542
+node,2962962364,OpenText,office,False,17.43706,78.38297
+node,4644283716,Option Matrix Infotech Private Limited.,office,False,17.45208,78.39347
+way,90465066,Oracle Campus Phase 1,office,False,17.44995,78.37363
+way,90465078,Oracle Campus Phase 2,office,False,17.44956,78.37425
+way,110018692,Oracle Campus Phase 3,office,False,17.4504,78.37318
+node,7025820825,Organic Thali kitchen,restaurant,False,17.44762,78.39109
+node,9903904325,Orient Cafe,cafe,False,17.44402,78.44581
+way,356520827,Orleans chamber,restaurant,False,17.41623,78.49386
+node,9626951877,Ottoman's Cafe,restaurant,False,17.50964,78.31809
+way,1544837614,ouce canteen,cafe,False,17.40656,78.51964
+node,7246812296,Outlook HR Solutions,office,False,17.39295,78.43931
+node,7025820891,Oven Italia,restaurant,False,17.44167,78.39122
+node,1215250883,Oysters Blue,restaurant,False,17.45823,78.36612
+way,355885219,Paaka Organic Cafe,restaurant,False,17.47377,78.29697
+node,5261952123,Paaka Organic Cafe,restaurant,False,17.47369,78.29706
+node,928699178,Pakwaan,restaurant,False,17.45582,78.48492
+node,7248877412,Pakwan Grand,restaurant,False,17.42607,78.37718
+node,6259475585,Palamuri Grill,restaurant,False,17.45225,78.38503
+node,4680378091,Palamuru Grill,restaurant,False,17.46986,78.36592
+node,6983255280,Palamuru Grill,restaurant,False,17.36936,78.42869
+node,11696714186,palamuru grill,restaurant,False,17.36116,78.54477
+node,13285248842,Palleturi Dosa,restaurant,False,17.44848,78.35913
+node,13078068652,Paltech,office,False,17.43647,78.37359
+node,5957452586,Pan Shop,restaurant,False,17.4449,78.38661
+way,901041083,PANCHABHAKSHYA,restaurant,False,17.4813,78.39363
+node,12848339177,Panjab Restaurant,restaurant,False,17.42026,78.34804
+node,2708177366,Papaji Dhaba,restaurant,False,17.39761,78.51198
+way,357140975,Paradise,restaurant,False,17.4122,78.46551
+node,3159028268,Paradise,restaurant,False,17.45061,78.37918
+node,3387486482,Paradise,restaurant,False,17.49289,78.40459
+node,4410193889,Paradise,restaurant,False,17.36085,78.54456
+node,4705398998,Paradise,restaurant,False,17.44228,78.35648
+node,5405056231,Paradise,restaurant,False,17.44242,78.35649
+node,7248877414,Paradise,restaurant,False,17.44154,78.37644
+node,13535866503,Paradise,restaurant,False,17.36209,78.47507
+node,7244300075,Paradise - Take Away,restaurant,False,17.44138,78.44819
+node,1642224750,Paradise Biriyani,restaurant,False,17.45063,78.37929
+node,5541577061,Paradise Biryani,restaurant,False,17.40787,78.59788
+node,6212803090,Paradise Biryani,restaurant,False,17.44435,78.4625
+node,13707212259,Paradise Cafe,cafe,False,17.44171,78.48726
+way,274798850,Paradise Hotel,restaurant,False,17.4416,78.4872
+node,10821080199,Paradise restaurant,restaurant,False,17.39898,78.56063
+node,13707220102,Paradise Secunderabad,restaurant,False,17.44148,78.48731
+node,2496730519,Paradise Takeaway,restaurant,False,17.40388,78.45285
+node,3554603086,Parathas,restaurant,False,17.46201,78.3673
+node,2653184588,Parivaar,restaurant,False,17.47681,78.56365
+node,8990527811,Parivar Vegetarian,restaurant,False,17.47751,78.56179
+node,13198367702,Patiala Plate,restaurant,False,17.44219,78.35695
+node,6218822186,Paya House,restaurant,False,17.40827,78.44648
+node,3159027259,Pearson Prometric center,office,False,17.42531,78.42486
+node,13965391468,Pepper Green,restaurant,False,17.42632,78.32922
+node,1866946857,Pepper Pods,restaurant,False,17.46492,78.50333
+node,5392757277,Perceptive Analytics Pvt. Ltd.,office,False,17.43588,78.36128
+node,6187870086,Peshawar,restaurant,False,17.40282,78.46152
+node,10087099043,Peshawar,restaurant,False,17.37092,78.50047
+node,11298665769,Phoneix Aquilla,office,False,17.41757,78.34053
+node,7021303678,Photon Technologies,office,False,17.45075,78.38762
+node,1416850704,Pickles,restaurant,False,17.44127,78.50035
+way,733460791,Pine,restaurant,False,17.45549,78.37327
+way,357608412,pinnacle overseas consultants,office,False,17.40791,78.45007
+node,7113622287,Pista House,restaurant,False,17.49798,78.39037
+node,7246751304,Pista House,restaurant,False,17.47943,78.55739
+node,8978050171,Pista House,restaurant,False,17.35638,78.47349
+node,9885009621,pista house,restaurant,False,17.51211,78.47886
+node,10790318144,Pista House,restaurant,True,17.43161,78.372
+node,13747582801,Pista House Restaurant,restaurant,False,17.43193,78.60851
+node,12536226069,Pithapuram Chicken Pakodi,restaurant,False,17.47582,78.56753
+node,1275490943,Pizza Hut,restaurant,True,17.44531,78.38638
+node,1891013314,Pizza Hut,restaurant,True,17.42223,78.4653
+node,3777430735,Pizza Hut,restaurant,True,17.42283,78.46226
+node,5405056143,Pizza Hut,restaurant,True,17.44145,78.35894
+node,6652949193,Pizza Hut,restaurant,False,17.40754,78.44234
+node,7035236529,Pizza Hut,restaurant,True,17.43461,78.3869
+node,7244029378,Pizza Hut,restaurant,True,17.407,78.3836
+node,8465488366,Pizza Hut,restaurant,False,17.51572,78.48089
+node,11358156636,Pizza Hut,restaurant,True,17.49843,78.38798
+node,11447318961,Pizza Hut,restaurant,True,17.39349,78.34059
+node,13536769326,Pizza Hut,restaurant,True,17.43089,78.42118
+node,14489312854,Pizza Hut,restaurant,True,17.38892,78.49731
+node,6822126575,Pizza Time,restaurant,False,17.36598,78.55219
+node,5646829923,Planon software,office,False,17.41476,78.42208
+node,7021303701,PlayMotion,office,False,17.45084,78.38585
+way,1500229722,Plaza,restaurant,False,17.45727,78.36572
+node,7152903470,PLLC software Solutions,office,False,17.36807,78.5403
+node,6218846185,Pragathi Industries,office,False,17.40827,78.44934
+node,6115279982,Pramati Technologies Pvt. Ltd.,office,False,17.42334,78.44934
+node,7027716899,Praneeth HP Gas Agency,office,False,17.45061,78.39094
+node,13951297565,Precog,office,False,17.44578,78.34885
+node,5160665781,President Dhaba,restaurant,False,17.45008,78.38581
+node,10790483074,President Dhaba,restaurant,False,17.42995,78.41139
+node,11447318966,Prezmo,cafe,False,17.39364,78.34093
+node,7021303621,Prime Software Solutions Pvt Ltd,office,False,17.44252,78.38731
+node,13614017002,PrimEra Medical Technologies ( Corporate Office ),office,False,17.44674,78.38636
+node,6693360857,Prince Hotel,restaurant,False,17.39457,78.4422
+node,14384275595,Priya's Kitchen,restaurant,False,17.37236,78.52309
+node,7021303631,Prog9 Softtech Private Ltd,office,False,17.44244,78.38731
+node,8990526578,Protein And More,restaurant,False,17.47917,78.55922
+node,11015675861,Proventures Education & Consulting Services,office,False,17.46541,78.30855
+node,7140598803,Proventures Education and Consulting Services,office,False,17.45169,78.38549
+node,5405058516,Pulav curry rice,restaurant,False,17.43783,78.36568
+node,1224527821,Punjabi Rasoi AC,restaurant,False,17.43896,78.3643
+node,6937779968,Punjabi Tadka,restaurant,False,17.46247,78.36562
+node,6868808571,Purva Summit,office,False,17.45359,78.37012
+node,14459069281,QuickHey Technologies,office,False,17.37712,78.51797
+node,8230990105,Qutub Shahi Kitchens,restaurant,False,17.40591,78.55637
+node,6822126538,R Royal Bawarchi Restaurant,restaurant,False,17.41756,78.63132
+node,6779722803,R&D Mechanical,office,False,17.28081,78.53944
+node,5835835110,R. R Empire,office,False,17.44986,78.38615
+node,8465488365,Raaga,restaurant,False,17.51605,78.48121
+way,358053596,ragavendhra tiffin center,restaurant,False,17.37116,78.54061
+node,6765562767,Raghavedndra Vegitarian,restaurant,False,17.42927,78.51558
+node,9903987791,raghavendra bhavan,restaurant,False,17.54094,78.39378
+way,1164100703,Raghavendra Tiffin Centre,restaurant,False,17.40124,78.56124
+way,331355959,RAGHAVENDRA TIFFINS,restaurant,False,17.39924,78.51225
+node,1713960847,Raghavendra Tiffins,cafe,False,17.36517,78.55681
+node,6779945608,raghavendra tiifin  center,restaurant,False,17.51293,78.55489
+node,7021303696,Raj news Telugu,office,False,17.43764,78.40144
+node,7008120224,Raja Rani Ruchulu,restaurant,False,17.49109,78.40752
+node,5409161322,Raja Vari Ruchulu,restaurant,False,17.48859,78.41367
+node,10171342017,Raju Gari Biriyani,restaurant,False,17.44621,78.39217
+node,7244029373,Rajugari Pulav,restaurant,False,17.40696,78.3924
+node,6935202898,ram,cafe,False,17.39461,78.62074
+node,9732460760,Ram Ki Bandi,restaurant,False,17.48461,78.55264
+way,356482415,Rambharosa Tiffins,restaurant,False,17.38764,78.49024
+node,6935357885,ramc,cafe,False,17.30412,78.51412
+node,6935318131,Rams,cafe,False,17.44025,78.36187
+node,4407603692,Rams Dosa,restaurant,False,17.4233,78.42928
+node,6653388785,Ramus tiffins amd roti center,restaurant,False,17.49454,78.32122
+node,4196826123,Rang Rasiya,restaurant,False,17.4409,78.48591
+way,356438957,rangoli food court,restaurant,False,17.39842,78.53582
+node,6133852987,Rao's Guest House,restaurant,False,17.50303,78.51266
+node,7025820763,Rapido Technologies,office,False,17.43851,78.39548
+node,7611073843,Rasooi Ghar,restaurant,False,17.4581,78.36452
+way,265633158,RASVEK softech pvt,office,False,17.41339,78.49117
+node,7246751300,Ratna pure veg,restaurant,False,17.47388,78.57075
+node,7025820748,Ray Business Technologies Pvt Ltd.,office,False,17.43812,78.39372
+node,2052606568,Rayalaseema Ruchulu,restaurant,False,17.40291,78.46298
+node,5970759667,Rayalaseema Ruchulu,restaurant,False,17.44661,78.38426
+node,7171334823,Rayudu family restarant,restaurant,False,17.45408,78.42342
+node,5063437424,Realpage,office,False,17.43698,78.38398
+node,10171328862,Red Bucket,restaurant,False,17.45168,78.39248
+node,10806671031,Red Bucket,restaurant,False,17.48976,78.60148
+node,10687757496,Red Bucket Biryani,restaurant,False,17.46861,78.54397
+node,10821080200,Red Bucket biryani,restaurant,False,17.39934,78.56053
+node,2352094397,Red rose cafe,cafe,False,17.42138,78.45577
+node,10262078608,REDDY'S KITCHEN,restaurant,False,17.45069,78.53321
+node,7244480642,Reddy's tiffin center,restaurant,False,17.39263,78.43792
+node,7244480649,Reddy's tiffin center,restaurant,False,17.39442,78.43523
+node,6593421979,Renuka Food Panzer Chicken Food Court,restaurant,False,17.42086,78.56476
+node,7027716893,Restaurant Guest Wifi Solutions,restaurant,False,17.45083,78.39476
+way,341366884,RIO,cafe,False,17.44052,78.49564
+node,6710912114,Rio Cafe,cafe,False,17.44049,78.49564
+way,357612835,rithika financial services,office,False,17.36141,78.54453
+node,7035236544,RMSI,office,False,17.43524,78.38578
+way,1059327349,Roast CCx,cafe,True,17.42357,78.43229
+node,11597323663,Roastery,cafe,False,17.42328,78.43155
+node,2606351757,Rock Castle,restaurant,False,17.42098,78.44241
+node,5405056232,Rock deal restaurant  and bar,restaurant,False,17.44158,78.35856
+node,1452415913,Roll Cal,restaurant,False,17.45962,78.366
+node,9713129747,roobaroo cafe,cafe,False,17.35242,78.51147
+node,11027534546,Rose land cafe,cafe,False,17.43212,78.44617
+node,4214136895,Roti Wala,restaurant,False,17.43954,78.4481
+node,7642365583,Royal Reve Hotel,restaurant,False,17.44126,78.50058
+node,7025820905,RR Technologies,office,False,17.44187,78.38878
+node,13287712047,RS Dhaba Restaurant,restaurant,False,17.45114,78.36955
+way,265419897,ruchi chinese fast food,restaurant,False,17.41291,78.48828
+node,3554603087,Rumaan,restaurant,False,17.35964,78.4712
+node,2710632106,Rumaan Cafe,cafe,False,17.39889,78.41649
+node,8058870102,Rumaan Resturant,restaurant,False,17.35217,78.5065
+node,7246517950,rv spice,restaurant,False,17.48654,78.39118
+way,413287761,S&P Global,office,False,17.45711,78.37142
+node,10836288174,Saba Cafe,restaurant,False,17.37639,78.43085
+node,9918563535,Sagar's Kitchen,restaurant,False,17.51637,78.35711
+node,7463187079,Sahara Restaurant,restaurant,False,17.49632,78.45511
+node,890311840,Sahib Sindh Sultan,restaurant,False,17.41513,78.44921
+node,12785253145,sai balaji tiffin center,restaurant,False,17.56221,78.45472
+node,6822126568,Sai Balaji Tiffins,restaurant,False,17.43883,78.43705
+node,6684817721,Sai Darshini,restaurant,False,17.44195,78.4404
+node,8107751448,Sai Darshini,restaurant,False,17.4421,78.44083
+node,8909248526,Sai Durga Family Restuarant,restaurant,False,17.44402,78.43349
+node,14489282741,Sai Food Court,restaurant,False,17.51149,78.40643
+node,7025820775,Saky Technologies Pvt Ltd,office,False,17.44608,78.3999
+way,558276571,Salapuria Sattva Knowledge City,office,False,17.43237,78.38113
+node,4684713994,Salarjung Museum Tea Stall,cafe,False,17.37117,78.47993
+way,265634539,salsa,restaurant,False,17.495,78.33337
+node,7021303731,Sambal,restaurant,False,17.43783,78.38847
+way,576964691,Sampoorna,restaurant,False,17.41014,78.6045
+node,7025820753,Sampradaya Ruchulu Restaurant,restaurant,False,17.43854,78.3903
+node,5692072169,Sampradhaya curry point,restaurant,False,17.44693,78.39182
+node,7043416947,Samskruthi Hotel,restaurant,False,17.45073,78.36427
+node,10279728132,Sanali Info Park,office,False,17.42612,78.42176
+way,536886955,Sanchalan Bhavan Canteen,restaurant,False,17.438,78.50968
+node,6765562772,Sandarshini Udipi Veg,restaurant,False,17.42149,78.51728
+node,7244260608,Sandwich Eatery,restaurant,False,17.49481,78.35611
+node,6246300070,Sangam Hotel,cafe,False,17.38416,78.49381
+node,3490099034,Sangeetha fine dining restaurant,restaurant,False,17.49588,78.33824
+node,7025820906,Sanjha Chulha Punjabi Food Joint,restaurant,False,17.44151,78.38888
+node,2466623373,Sanman,restaurant,False,17.42662,78.53152
+node,6847914720,Sanman Tiffins,restaurant,False,17.45333,78.43496
+node,2817350830,Santhi Bakers,cafe,False,17.38638,78.44006
+node,2261567007,Santhosh Dhaba,restaurant,False,17.38714,78.47769
+node,7243983830,Santhosh Family Dhaba,restaurant,False,17.41386,78.39483
+node,7244033603,santhosh family dhaba,restaurant,False,17.36763,78.52157
+node,6255329590,Santosh Daba,restaurant,False,17.39113,78.47768
+way,357969299,santosh dabba,restaurant,False,17.37373,78.54149
+node,6209990587,Santosh Dabha,restaurant,False,17.40579,78.46509
+node,6222399986,Santosh Dabha,restaurant,False,17.4019,78.46249
+node,2708121233,Santosh Dhaba,restaurant,False,17.39215,78.51062
+node,5405056315,Santosh dhaba,restaurant,False,17.44109,78.3605
+node,7473097036,Santosh Dhaba,restaurant,False,17.3983,78.56047
+node,7171334826,santosh family dabha,restaurant,False,17.45502,78.42224
+node,9605300297,Santosh family dhaba,restaurant,False,17.48941,78.31435
+node,7021303685,Sapience Consultancy & Research Pvt Ltd,office,False,17.44687,78.38529
+node,12852271071,Sara restaurant,restaurant,False,17.4142,78.48093
+node,4705388500,Sardarji's Dhaba,restaurant,False,17.44198,78.35717
+node,878278853,Sarvi Cafe,restaurant,False,17.41287,78.44972
+node,6693360867,Sarvi Hotel,cafe,False,17.39442,78.4398
+node,12422483853,Sarvi Restaurant,restaurant,False,17.40517,78.45181
+node,13536807336,Sarvi Restaurant,restaurant,False,17.41291,78.44979
+node,6768700085,Satven - Satyam Venture Engineering Services,office,False,17.44226,78.48025
+node,10262083190,SATYA NARAYANA CAFE,cafe,False,17.44695,78.53284
+node,13737407382,Saudi Arebian restaurant,restaurant,False,17.43844,78.4485
+way,776390925,Savage Chinese and American Bistro,restaurant,False,17.33103,78.57039
+node,7243928590,Savage Chinese and American Bistroo,restaurant,False,17.33099,78.57041
+node,8233202652,SBI Life Insurance,office,False,17.49934,78.51171
+node,7021303686,SCI IT Solutions Pvt Ltd/ Radiant Digital Solutions Pvt Ltd,office,False,17.44714,78.38535
+node,6936812106,Scidmore Park,cafe,False,17.41777,78.62842
+node,12854596350,Sea Rock Cafe,cafe,False,17.41962,78.46245
+node,2708158479,Seasons,restaurant,False,17.39484,78.51116
+node,12852192070,seasons,restaurant,False,17.39574,78.52889
+node,7021303672,Seo Development Company,office,False,17.45015,78.38744
+node,2712519174,SEO training company,office,False,17.40724,78.48955
+node,7021303628,Sep Architects Pvt Ltd.,office,False,17.44248,78.38724
+node,2963764844,Servcorp,office,False,17.44471,78.38018
+node,12976196537,Seven Sisters,restaurant,False,17.46827,78.37577
+node,626897044,seven star cafe,cafe,False,17.36929,78.47834
+node,8107927746,shabnam hotel,restaurant,False,17.46236,78.47111
+node,626897444,Shadab Hotel,restaurant,False,17.36875,78.47554
+node,8387157865,Shade,restaurant,False,17.40342,78.51445
+node,7088103681,Shadhab bekary & cafe,cafe,False,17.52976,78.26351
+node,8315147286,shagh house,restaurant,False,17.39612,78.42504
+node,7248877413,Shah Ghouse,restaurant,False,17.42668,78.37645
+node,626897569,Shahran hotel,restaurant,False,17.35963,78.47407
+node,7025820813,Shake Stories,restaurant,False,17.44752,78.39441
+node,9903987779,shakes N slices,cafe,False,17.5379,78.36418
+node,487804834,Shanbhag Restaurant,restaurant,False,17.40305,78.47645
+node,2708250165,Shanti Deluxe,restaurant,False,17.39924,78.51269
+node,12385809957,Sharkify Insurance,office,False,17.42939,78.45601
+node,6208399485,Sharp Detective & Security Services,office,False,17.40258,78.46162
+node,10732489637,Shazaan Cafe,cafe,False,17.39748,78.40097
+node,7243974415,sheela cafe,cafe,False,17.39637,78.50318
+way,1385721771,Sher-e-Punjab Dhaba,restaurant,False,17.43858,78.45219
+node,6652949189,Sherton Restaurant,restaurant,False,17.38119,78.4846
+node,7027716889,Shilpalaya Associates,office,False,17.44849,78.40052
+node,6765562759,Shine Cafe,cafe,False,17.42548,78.515
+node,2542979700,Shiva Ganga Resturant,restaurant,False,17.37008,78.51998
+node,12854573905,Shivanand Hotel,restaurant,False,17.38183,78.51815
+node,6822126525,SHIVANYA RESTAURANT,restaurant,False,17.43256,78.44601
+node,7025820845,Shore Infotech India pvt,office,False,17.4368,78.3963
+node,7021303626,Shras IT Solutions Pvt Ltd,office,False,17.44256,78.38723
+node,7025820902,Shree Santhosh Family Dhaba,restaurant,False,17.44164,78.39066
+node,10262331700,Shri golden palace,restaurant,False,17.38318,78.43823
+node,12006457188,Shubham Palace,restaurant,False,17.38714,78.34043
+node,13409224011,Si Nonna's,restaurant,False,17.42024,78.3796
+node,7244243970,siddharath mess,restaurant,False,17.40069,78.50766
+node,6855217386,Siddique Kebab,restaurant,False,17.46103,78.36645
+node,6822126623,Sikander Irani Tea And Snacks Point,cafe,False,17.43778,78.44019
+node,7021303736,Simhapuri Deluxe,restaurant,False,17.45137,78.38664
+node,5405055453,Simply south,restaurant,False,17.44267,78.35714
+node,7021303618,Sine90 Software Labs Pvt Ltd,office,False,17.44275,78.38615
+node,6581371259,Singh Foods,restaurant,False,17.4207,78.57126
+node,11015825647,SIS Group Enterprises,office,False,17.42694,78.4578
+node,2352106017,Sitara,restaurant,False,17.40714,78.44037
+node,6255631790,Sitara,restaurant,False,17.43087,78.4478
+node,6209990590,Sitara Cafe,cafe,False,17.40141,78.46414
+node,6822126615,SITARA FOODS,restaurant,False,17.44354,78.4339
+node,2217950120,Sitara Grand,restaurant,False,17.34589,78.55253
+node,6822126528,Siva Sai Biryani Point,restaurant,False,17.49596,78.4524
+node,6847914860,Siva Sai Biryani Point,restaurant,False,17.49596,78.45241
+node,7021303761,SK Fast Food,office,False,17.45,78.38547
+node,7967446220,Skyroot Aerospace,office,False,17.4562,78.36955
+node,7021303679,Smarttrak Solar Systems,office,False,17.44398,78.3853
+node,13026159670,Smoke shack,restaurant,False,17.53682,78.49037
+way,1303942376,Snap Mandi,restaurant,False,17.32855,78.60577
+node,7025820839,Sneha Software Solutions,office,False,17.43469,78.39199
+node,11597256218,SO - The Sky Kitchen,restaurant,False,17.41613,78.41685
+way,68883426,SoftSol,office,False,17.43959,78.37801
+node,13849668773,Software Engineering Research Centre,office,False,17.44576,78.34873
+node,5965559685,Soma's Kitchen,restaurant,False,17.44428,78.38799
+node,660914316,Something Fishy,restaurant,False,17.4315,78.38871
+way,773660988,Sonata Software,office,False,17.40658,78.32085
+node,7007941046,Southern Kitchen,restaurant,False,17.49483,78.33978
+node,7025820824,Southern Spice,office,False,17.44788,78.39077
+node,7021303732,Southwok Restaurant,restaurant,False,17.43784,78.38714
+node,10806671084,Special Tiffins,restaurant,False,17.50169,78.589
+node,8465488367,SPG Grand,restaurant,False,17.5156,78.48112
+node,1215243542,Spice Village,restaurant,False,17.46191,78.36689
+node,1909499642,SpiceTribe,restaurant,False,17.43912,78.39772
+way,232954418,Spicy Hub,restaurant,False,17.36552,78.54308
+node,6009842126,Spicy Hub,restaurant,False,17.4449,78.38738
+node,4978782272,Spicy Restaurant,restaurant,False,17.36773,78.57891
+node,5608451451,Sree Balaji Sweet Shop,cafe,False,17.41989,78.51726
+node,7025820793,Sree Uma Grand - Multicuisine Restaurant,restaurant,False,17.4427,78.39305
+node,8909212368,SRG Rubber,office,False,17.43379,78.49105
+node,7570696449,Sri Balaji Exclusive Dhaba,restaurant,False,17.47304,78.51036
+way,357589698,sri balaji mithai shop,restaurant,False,17.37077,78.54096
+node,6503654492,"Sri Balaji Tiffins, Meals & Curry Point",cafe,False,17.42035,78.56576
+node,8232796799,Sri Balaji Veg,restaurant,False,17.37363,78.50251
+way,357589744,sri chandana,restaurant,False,17.37112,78.54183
+way,340062816,Sri Forum Food Court,restaurant,False,17.48505,78.38931
+node,7025820808,Sri Kakatiya Industries (India)Pvt.ltd,office,False,17.43512,78.39383
+node,6771713700,Sri Kanya Comfort,restaurant,False,17.42965,78.45543
+node,6593421940,Sri Karthikeya's Turning Point Food Court,cafe,False,17.42296,78.56839
+node,12536257515,Sri Lakshmi Restaurant,restaurant,False,17.47349,78.57003
+node,12541130567,Sri Lakshmi Restaurant,restaurant,False,17.47355,78.57006
+node,14489282760,Sri Madhuram,restaurant,False,17.49768,78.39758
+node,4398614589,Sri Navayuga Hotel,restaurant,False,17.49553,78.33211
+node,7836389749,Sri Raghavendra Bhavan Udipi,restaurant,False,17.49489,78.35328
+node,8230990104,Sri Raghavendra Hotel,restaurant,False,17.40605,78.55591
+node,6765562773,Sri Raghavendra Udipi Veg,restaurant,False,17.42953,78.51266
+node,7244260609,Sri Ram Chit Funds,office,False,17.49475,78.35612
+node,7244226215,sri ratna,restaurant,False,17.47912,78.58659
+node,9370052913,Sri Ratna,restaurant,False,17.50075,78.58621
+node,6593421949,Sri Sai Narmadha Tea & Tiffins,cafe,False,17.42325,78.56783
+node,7025820893,Sri Sai Venkateshwara Hotel,restaurant,False,17.44155,78.39121
+node,7345777442,Sri Siddi Chamundeshwari,cafe,False,17.32112,78.37136
+node,7385432960,Sri Technologies,office,False,17.43095,78.39313
+node,12536226071,Sri Venkataeswara tiffins,restaurant,False,17.47553,78.56768
+node,13437025128,Sri Venkateshwara tiffin center,restaurant,False,17.3663,78.39242
+node,13285248838,Sri Vindha Tiffins,restaurant,False,17.44887,78.35737
+node,2708172405,SRR Dickys,restaurant,False,17.39709,78.51172
+node,9369175403,Star Maa,office,False,17.42414,78.43021
+way,356233723,Starbucks,cafe,True,17.41696,78.41607
+node,5448265105,Starbucks,cafe,True,17.43291,78.40712
+node,5515637837,Starbucks,cafe,True,17.44145,78.38079
+node,5620024292,Starbucks,cafe,True,17.41937,78.44822
+node,9803882481,Starbucks,cafe,True,17.44965,78.36352
+node,10718145770,Starbucks,cafe,True,17.44787,78.37904
+node,11447355806,Starbucks,cafe,True,17.38596,78.33371
+node,8886830740,Startbot,office,False,17.49656,78.33644
+way,396643439,State Bank Institute of Rural Development,office,False,17.46716,78.33374
+node,12695800228,Stellar Reserve,restaurant,False,17.42264,78.41097
+way,356022241,Stonedge Technnologies and Robotics,office,False,17.44427,78.48161
+node,7246482632,Strstosphere it services pvtltd,office,False,17.4901,78.39377
+way,265627863,STS sylon techno solutions,office,False,17.40997,78.48897
+node,13285248836,Subhodayam Tiffins,restaurant,False,17.44851,78.35663
+node,902311097,Subway,restaurant,True,17.44327,78.47877
+node,5614675921,Subway,restaurant,True,17.40432,78.51525
+node,13154692137,subway,restaurant,False,17.37354,78.41114
+node,6822126628,Sudha Hotel,restaurant,False,17.46438,78.45095
+node,7021303625,Sufisoft Pvt Ltd,office,False,17.44249,78.38736
+way,360984446,Sukha Sagara,restaurant,False,17.46411,78.49171
+node,6372375643,SunRise food court,restaurant,False,17.37583,78.5409
+node,7025820821,Super Lean Meals,restaurant,False,17.45164,78.39248
+node,5104431823,suprabat tiffins,restaurant,False,17.42404,78.45341
+node,8110991126,Suprabath Tiffins,restaurant,False,17.42941,78.55194
+node,4486627616,Suprabhat Tiffins,restaurant,False,17.44125,78.44848
+node,8111070732,Surabhi Bar and Restaurant,restaurant,False,17.4285,78.55112
+node,2835242778,Surabhi Restaurant,restaurant,False,17.45525,78.42272
+node,10279697199,Surabhi Restaurant,restaurant,False,17.34014,78.56365
+node,12854677474,surabhi tiffin center,restaurant,False,17.396,78.52941
+node,13707166668,Surabhi Udupi Veg Restaurant,restaurant,False,17.44172,78.4866
+node,7088581772,Surekha Tiffins,cafe,False,17.5333,78.51609
+way,357040594,Suruchi,cafe,False,17.31769,78.40322
+node,11361156221,SUSHMA TEA POINT,cafe,False,17.49274,78.38438
+node,7244175919,Sutherland Global Service,office,False,17.412,78.37056
+node,5500106422,Sutra Enterprises,office,False,17.50266,78.57193
+node,5404824143,SVK canteen,cafe,False,17.436,78.36007
+node,11414945481,SVR Grand Family Restaurant,restaurant,False,17.40977,78.48723
+way,1452411994,SWAAD,restaurant,False,17.36012,78.5609
+node,4548771589,Swaadh Dine,restaurant,False,17.4638,78.34719
+way,1199766652,Swach,restaurant,False,17.45515,78.38442
+node,675646780,Swagath,restaurant,False,17.40621,78.49616
+way,331629090,swagath grand,restaurant,False,17.48231,78.55345
+node,3387327055,Swagath Grand,restaurant,False,17.49316,78.40389
+node,4367831991,swagath grand,restaurant,False,17.36371,78.54382
+node,7244113126,swagath grand,restaurant,False,17.36825,78.52542
+node,7246516891,swagath grand,restaurant,False,17.49262,78.40515
+node,6629546524,Swagath Multicuise Family Restaurant,restaurant,False,17.41019,78.58593
+node,4711427792,Swagath Restaurant,restaurant,False,17.41601,78.41082
+way,356182760,Swan Environmental Pvt Ltd,office,False,17.44959,78.39268
+node,4985144421,Swanthi curry restaurant,restaurant,False,17.39007,78.49221
+node,12972335836,Swaraaj military hotel,restaurant,False,17.4581,78.37162
+node,1340889258,Swathi Tiffins,cafe,False,17.37652,78.55751
+node,11033994406,Swathi Tiffins,restaurant,False,17.42549,78.45731
+node,4980149821,Sweekar,restaurant,False,17.39018,78.49082
+node,2712663887,Sweekar Tiffins,restaurant,False,17.41229,78.48879
+node,1365116006,Sweet Nirvana,restaurant,False,17.4364,78.39727
+way,768455933,syala drive in,restaurant,False,17.4345,78.41252
+node,7021303676,Syena Infosoft Pvt Ltd,office,False,17.45179,78.38777
+node,13437133815,Syla Terrace Kitchen,restaurant,False,17.35888,78.38749
+node,13531355141,Synopsis,office,False,17.45832,78.37252
+way,1249553644,T Grill,restaurant,False,17.41475,78.33273
+node,6268103691,T-grill,restaurant,False,17.44254,78.39615
+node,10185358942,T-Hub Phase 2,office,False,17.43401,78.37902
+node,12972335840,Taara South Indian Kitchen,restaurant,False,17.45739,78.372
+node,7244263505,taaza tiffins,restaurant,False,17.36696,78.58043
+node,8195791311,Tabala,restaurant,False,17.40109,78.57891
+node,4979122956,Tabla Nagole,restaurant,False,17.35749,78.55754
+node,7936153755,Tabla Restaurant,restaurant,False,17.49645,78.39718
+node,525052103,Taj Belson,restaurant,False,17.44236,78.49365
+node,3619374555,Taj Mahal Hotel,restaurant,False,17.3919,78.47683
+node,4683188792,Taj Restaurant,restaurant,False,17.35942,78.4713
+node,324834915,Taj Tristar,restaurant,False,17.44144,78.4935
+node,1215744396,Tasty Food TamilNadu cuisine,restaurant,False,17.46463,78.36638
+node,9914161642,Tasty Touch,restaurant,False,17.33114,78.58816
+node,8386503704,Tasty Train,restaurant,False,17.49701,78.33577
+node,6934788932,tata consultancy,office,False,17.44926,78.35197
+node,7021303687,TAU Films India Pvt Ltd,office,False,17.43813,78.38718
+node,635576797,Tawah,restaurant,False,17.40283,78.51001
+node,11772090397,Tawakal Cafe,cafe,False,17.49702,78.36138
+way,68883415,TCS Deccan Park,office,False,17.44431,78.37795
+node,6372301072,tea,cafe,False,17.37568,78.54096
+node,11422123769,Tea and Snacks,cafe,False,17.427,78.45826
+node,13673574376,Tea house,cafe,False,17.40334,78.48342
+node,9960782562,tea time,cafe,False,17.57017,78.43191
+node,13436948447,tea time,cafe,False,17.39882,78.4998
+node,7021303711,Tea Trails Cafe,cafe,False,17.43735,78.38539
+node,7021303675,Teamworks Creative Solutions,office,False,17.45143,78.38749
+node,7642365584,Tech Mahindra BPO Limited,office,False,17.43996,78.50005
+way,846811095,Tech Mahindra SEZ,office,False,17.57117,78.43648
+node,7025820827,Techgallore It Solutions,office,False,17.44812,78.39124
+node,6161344386,TechMahindra Infocity,office,False,17.45326,78.3717
+node,6161311486,TechMahindra SEZ,office,False,17.45167,78.3726
+node,7025820844,Technovert,office,False,17.43734,78.39321
+node,3943151563,Telahu,restaurant,False,17.44578,78.37752
+way,356458936,Telangana Spice Kitchen Bar&Grill,restaurant,False,17.42873,78.41974
+node,6822126533,Telangana Tea Stall,cafe,False,17.41924,78.44185
+node,10279728141,Teleperformance Limited,office,False,17.45526,78.37278
+node,10609577259,Telstra Hyderabad,office,False,17.43739,78.38659
+node,9370052907,Terrace grill,restaurant,False,17.47954,78.55864
+node,6089840786,Terrasen Cafe,cafe,False,17.42049,78.44109
+node,9272496603,Tez Solutions,office,False,17.47412,78.49701
+node,11358156630,TGI Fridays,restaurant,False,17.48374,78.38897
+node,1948590601,Thai Express,restaurant,False,17.4266,78.43823
+node,9918563534,The 7 Hills Restaurant and Bar,restaurant,False,17.51729,78.35772
+node,7025820897,The Adda,restaurant,False,17.44153,78.39065
+node,12992920831,The Arabian Nights Mandi Restaurant,restaurant,False,17.49191,78.61004
+node,7025820780,The Blender's Cafe,cafe,False,17.44425,78.39739
+node,6822126639,The Burger chefs,restaurant,False,17.49439,78.34595
+node,7025820916,The Burrito Bowl,restaurant,False,17.44141,78.38804
+node,7010429408,the chocolate room,cafe,False,17.40567,78.47914
+node,10836288192,The Chocolate Room,restaurant,False,17.3699,78.42884
+node,1883409259,The Clay Pot,restaurant,False,17.42507,78.42136
+node,6594823489,The English Cafe,restaurant,False,17.42421,78.344
+node,7114016585,The Exotic Shawarma,restaurant,False,17.39347,78.43893
+way,1233766285,The Fisherman's Wharf,restaurant,False,17.41108,78.33182
+way,412935840,The Glass Onion,restaurant,False,17.43203,78.35441
+node,6935579741,The grand truck road,restaurant,False,17.45189,78.38566
+way,416986626,The Hive Drive In,restaurant,False,17.48404,78.38099
+node,6997870508,The Hoppery,restaurant,False,17.43006,78.39114
+node,7021303638,The Kovil,office,False,17.44224,78.38554
+node,7025820823,The London Shakes,restaurant,False,17.45135,78.39177
+node,13965391454,The Nawaabs,restaurant,False,17.42705,78.32852
+way,889543541,The Pavilion Drive-In,restaurant,False,17.42746,78.40247
+node,5405059618,The platina,office,False,17.44835,78.36313
+node,10280159833,The Seventh Heaven Restuarant and Bar,restaurant,False,17.42792,78.4525
+way,356287939,The Spicy Venue,restaurant,False,17.4351,78.41091
+node,3558158456,The Square,restaurant,False,17.47264,78.37288
+node,7003041686,The Stop 'n Go,cafe,False,17.45703,78.50862
+node,13715402826,The Study Sip,cafe,False,17.49501,78.39271
+node,13715420823,The Study Sip,cafe,False,17.49343,78.3931
+node,13715429716,The Study Sip,cafe,False,17.49435,78.39307
+node,13715448258,THE STUDY SIP,cafe,False,17.49521,78.39276
+node,6935609217,The sweet tooth,restaurant,False,17.44665,78.38886
+way,960681063,Theory Cafe & Desert Bar,cafe,False,17.4318,78.41468
+way,596476956,thinespo,restaurant,False,17.52537,78.48325
+node,11597368004,Third Wave Coffee,cafe,False,17.45744,78.37209
+node,13196312446,This The Place!,cafe,False,17.44408,78.38479
+node,2963037200,Thomson Reuters,office,False,17.43678,78.38165
+node,6585739364,ThoughtWorks India Pvt. Ltd.,office,False,17.44292,78.35729
+node,7025820871,Thurum Khan Restaurant,restaurant,False,17.4404,78.39356
+node,12536226053,Tiffi Canteen,restaurant,False,17.47525,78.56826
+way,1236743616,Tiffin Center,restaurant,False,17.50951,78.30028
+node,2715299136,Tiffin center,cafe,False,17.41032,78.4856
+node,6582335081,Tiffin Center,cafe,False,17.42203,78.56544
+way,642208375,Tilaks Kitchen,restaurant,False,17.44016,78.3991
+node,6563212163,Time Square-The Landmark Hotel,restaurant,False,17.44057,78.49749
+node,7834287539,Times Tiffins,restaurant,False,17.49662,78.35952
+node,4555556395,Tiny Village,restaurant,False,17.46385,78.34722
+way,632251670,Tollplus,office,False,17.44087,78.39816
+node,7027716897,Tollywood Thick Shakes,restaurant,False,17.44993,78.39476
+node,5375596703,Tom Yum Yum,restaurant,False,17.4297,78.41253
+node,10012888587,Tower Bavarchi Multi Cuisine Restaurant,restaurant,False,17.36969,78.51494
+node,13760072401,Transguard Electrical Systems,office,False,17.5299,78.45833
+node,13965391452,Trendset Onyx,office,False,17.42742,78.32926
+node,13747568101,Tridha Kitchen,restaurant,False,17.42948,78.60824
+node,6866164613,Trigeo Technologies,office,False,17.45164,78.3922
+node,6866164616,Trigeo Technologies,office,False,17.45059,78.39295
+way,756209350,TRP Resturant,restaurant,False,17.50741,78.35411
+node,14253889909,True Black Filmnagar,cafe,False,17.41428,78.40802
+node,4939727621,Trupthi Restaurant,restaurant,False,17.3752,78.55365
+node,13408726292,Tteokbokki,restaurant,False,17.41875,78.37739
+node,5541547977,Tulip Grand,restaurant,False,17.40823,78.59687
+node,7025820918,Tumba Bengali Food,restaurant,False,17.44205,78.38816
+node,6822126520,Turkish restaurant,restaurant,False,17.39887,78.41151
+node,1435322442,Turning Point,cafe,False,17.45249,78.53353
+node,5539317124,Turning Point Cafe,cafe,False,17.41947,78.51965
+node,5539317125,Turning Point Tiffin Centre,restaurant,False,17.41946,78.51968
+node,3639171625,TV9,office,False,17.42631,78.4388
+node,12848304977,Uber,office,False,17.41745,78.34629
+node,10262331701,udipi,restaurant,False,17.38245,78.43861
+way,355895211,Udipi Hotel,restaurant,False,17.49092,78.35335
+node,6370434382,Udipi Park Hotel,restaurant,False,17.43741,78.44565
+node,9958221196,Udipi's Aahar,restaurant,False,17.44928,78.36398
+node,2710846678,udupi tiffins,restaurant,False,17.44186,78.49569
+node,1985561846,Udupi Uphar,restaurant,False,17.44091,78.3607
+node,2134523286,Udupi Vihar,restaurant,False,17.44129,78.39131
+way,251804591,Udupy Ahar,restaurant,False,17.49122,78.39324
+node,11690756884,ulavacharu,restaurant,False,17.35919,78.54423
+node,5980853188,Ulavucharu,restaurant,False,17.42402,78.41207
+node,13285111310,Under The Stars,restaurant,False,17.44686,78.35334
+node,6880505428,UNIFY,office,False,17.43623,78.3822
+node,4489829172,United India Insurance Co. Ltd,office,False,17.44106,78.48733
+node,7021303698,United Technologies Corp,office,False,17.43752,78.38544
+node,6723691440,Universal Kababs & Biryani,restaurant,False,17.44174,78.44017
+node,4398575802,Unwired Labs (India) Pvt Ltd,office,False,17.42123,78.40067
+node,5405056434,UP THE BISTRO,restaurant,False,17.43583,78.36667
+way,355894929,Urban Kitchen,restaurant,False,17.49276,78.35316
+node,7021303729,Urban Spice kitchen,restaurant,False,17.44631,78.38878
+node,6261439688,Urban Vilage,restaurant,False,17.45222,78.38527
+node,4614088061,US Visa Finger Printing Centre,office,False,17.44286,78.47673
+node,7021303688,UTC Hyderabad Research and Design Center,office,False,17.43762,78.38548
+node,525059783,Utsav Restaurant,restaurant,False,17.44833,78.49282
+node,7246498936,ux reactor india pvt,office,False,17.48919,78.39306
+node,14251131159,V1 ( Value-One) Homemade,restaurant,False,17.39673,78.37173
+way,89914126,Value Labs,office,False,17.4494,78.3724
+node,7025820819,Varsity Management pvt ltd,office,False,17.44876,78.39178
+way,265418249,Vashista Restaurant,restaurant,False,17.49916,78.47626
+node,7021303702,Vasista Enterprise Solutions Pvt. Ltd.,office,False,17.44743,78.38525
+node,13531355142,Vatika,office,False,17.45849,78.37249
+node,11690958877,veggie chinese,restaurant,False,17.36226,78.54415
+node,7021303699,Velaga Soft Solutions Private Limited,office,False,17.44927,78.38552
+node,6153763385,Venkataramana Irani Chai Cafe,cafe,False,17.54303,78.49114
+node,7025820922,Venkateshwara Radium and Rexine Works,office,False,17.44213,78.38816
+node,7244119611,Venkateshwara Tiffin Center,restaurant,False,17.32924,78.2733
+node,7244140750,Venkateshwara Tiffin Center,restaurant,False,17.32923,78.2733
+node,6822126598,VENKATESHWARA TIFFINS CENTER,restaurant,False,17.53161,78.48773
+node,12541130547,Vennela Fast Food,restaurant,False,17.4738,78.56925
+node,7021303684,Verudix Solutions Pvt Ltd,office,False,17.43794,78.38788
+node,10933746576,Viatris Laboratories,office,False,17.41566,78.41937
+node,12839760926,Vibrant Living,restaurant,False,17.41801,78.3796
+node,12839760927,Vibrant Living,restaurant,False,17.41418,78.40511
+node,2729406949,Victoria cafe,cafe,False,17.40917,78.49006
+way,355950491,village china,restaurant,False,17.52744,78.48501
+node,2653181967,Vimukti Technologies Pvt. Ltd.,office,False,17.48023,78.55973
+node,12972336035,Vindago Innovations,office,False,17.45807,78.36839
+node,9094232018,Vindhu Tiffins,cafe,False,17.442,78.44407
+node,2177955040,Vinflora,restaurant,False,17.42958,78.42959
+node,7025820890,Vinsys IT Services India Pvt Ltd.,office,False,17.44114,78.39253
+node,6477254806,Vintech Computers,office,False,17.41671,78.48834
+node,7025820833,Virchow Biotech Pvt Ltd,office,False,17.45105,78.39145
+node,5323551821,Virinchi Limited,office,False,17.56371,78.5344
+node,2712694274,virupaksha organics private limited,office,False,17.41351,78.49274
+node,11484345718,"Vishal Nagar , Aru Restaurant",restaurant,False,17.48385,78.34857
+node,7025820822,Vision India Infrastructure Private Limited,office,False,17.45163,78.39207
+node,6249185487,Vistara,restaurant,False,17.49584,78.39511
+node,7244140658,Vistara,restaurant,False,17.4957,78.39512
+node,11747869748,Vistari Kitchen,restaurant,False,17.49738,78.39423
+node,11747869749,Vistari KITCHEN,restaurant,False,17.49581,78.39515
+node,11690890444,viyyala vari vindu,restaurant,False,17.36033,78.54501
+node,7025820760,VNS Makro Technologies (P) Ltd.,office,False,17.43888,78.39496
+node,4187312789,Vodafone,office,False,17.39428,78.47565
+node,7021303683,VOIP Office Telecommunication pvt ltd,office,False,17.43788,78.38787
+node,7021303666,Votigo Software Pvt Ltd,office,False,17.4386,78.38715
+node,8240054571,VV Tiffins,restaurant,False,17.41023,78.48442
+node,7025820838,Waffle House,cafe,False,17.43461,78.39396
+node,6411856963,WAFL Café,cafe,False,17.42236,78.34773
+node,6652824886,Wajid & Associates Interior Design,office,False,17.3808,78.49192
+node,928692476,Water Front,restaurant,False,17.42152,78.46537
+node,7025820754,Web Syn,office,False,17.4348,78.38759
+node,7021303682,WebFurther India Pvt. Ltd.,office,False,17.45004,78.38613
+way,1299545984,Wells Fargo Tower 4,office,False,17.42487,78.37753
+node,7248877411,Wellsfargo,office,False,17.42432,78.3788
+node,6752980030,Whatta Waffle and The Chicken ompany,restaurant,False,17.34312,78.55435
+way,596783347,white board cafe,cafe,False,17.44606,78.37773
+node,8387042825,White Rose,restaurant,False,17.46013,78.50063
+node,4575248395,Wild West Restaurant,restaurant,False,17.34239,78.55712
+way,265629199,wilshire software technologies,office,False,17.41068,78.48851
+node,344033897,Windows of the World,restaurant,False,17.4503,78.38166
+way,265419661,wine shop,restaurant,False,17.41263,78.47914
+node,6261444885,Wingster,restaurant,False,17.4515,78.39417
+way,186440854,Wipro Campus,office,False,17.4259,78.34357
+way,331633398,woodlands,restaurant,False,17.47648,78.56574
+node,12536226076,Woodside Hotel,restaurant,False,17.47504,78.56794
+node,12538889104,WR Woodland,restaurant,False,17.47652,78.56637
+node,12298767100,Wraps & Broast,cafe,False,17.45044,78.42537
+node,13532195617,Y2K Restaurant,restaurant,False,17.42645,78.45206
+node,6982568887,Y9 Cafe & Restuarant,restaurant,False,17.44844,78.36028
+node,6822126474,Yaqoob Ali Cafe,cafe,False,17.3554,78.46358
+node,7608653251,Ye Lo Chai,cafe,False,17.46468,78.36532
+node,6254339285,Yousufuan,restaurant,False,17.39168,78.46548
+node,12538877499,Yum Yum Tree,restaurant,False,17.47657,78.56534
+node,7025820850,YuppTV Corporate Office,office,False,17.4338,78.39895
+node,13532195626,Zaica Restaurant,restaurant,False,17.4264,78.45192
+node,9369819268,Zam Zam,restaurant,False,17.46526,78.56198
+node,13436947596,Zam Zam,cafe,False,17.36826,78.40036
+node,6208309286,Zam Zam Cafe,cafe,False,17.40197,78.46958
+node,2794664335,Zam Zam Hotel,restaurant,False,17.44197,78.48734
+node,6982568886,ZARA Hi-Fi,restaurant,False,17.4399,78.36373
+node,9642449961,ZAW BEVERAGES,office,False,17.44653,78.50236
+node,7021303671,Zee Telugu Office,office,False,17.43691,78.39687
+node,10732482012,Zeeshaan Cafe,cafe,False,17.39729,78.40065
+node,626896819,zeeshan hotel,cafe,False,17.36186,78.48655
+node,7027876786,Zeeshan hotel,cafe,False,17.38788,78.39996
+node,10226921318,Zen Bowls,cafe,False,17.39988,78.36728
+node,6427367873,ZF India ITC U2,office,False,17.40395,78.33139
+node,11447371963,ZF Technology Centre,office,False,17.42651,78.34022
+node,8387042811,Zinger Hut Fried chicken,restaurant,False,17.45412,78.49835
+node,7025820846,Zza Bar @ Syala 95A,restaurant,False,17.43675,78.3971
+node,5016530325,انترنت كاظم,office,False,17.41259,78.44598
