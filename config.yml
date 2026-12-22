@@ -1,0 +1,33 @@
+# Change anything here and run `dessertdesk run` again. Everything marked ASSUMPTION is a guess to replace with your own numbers.
+start: 2027-01-04           # a Monday; the 14-day plan and the CRM dates count from here
+days: 10                    # pitching days in the two weeks
+pitches_per_day: 12         # ASSUMPTION: doors one person can pitch in a day
+
+# ASSUMPTION: the kitchen's area. The first one is used for the results; the page offers all of them.
+kitchens: [Madhapur, Banjara Hills, Kukatpally, LB Nagar]
+
+run:                        # ASSUMPTIONS about the morning delivery, one rider
+  leaves: "08:00"
+  minutes: 180              # boxes must arrive before 11:00
+  kmh: 18
+  detour: 1.4               # road distance divided by straight-line distance
+  minutes_per_stop: 6
+  rs_per_km: 6
+
+# ASSUMPTIONS: the chance that one pitch becomes a standing order, and what a morning's order is worth
+kinds:
+  cafe: {wins: 0.15, order: 1500}
+  restaurant: {wins: 0.06, order: 1500}
+  office: {wins: 0.04, order: 2500}
+margin: 0.35                # share of an order left after ingredients, packing and kitchen time
+
+mornings: 300               # mornings simulated for every plan
+
+# Many branches, one buyer. These go to a separate head-office list, not to a street visit.
+chains: 'caf[eé] coff?e?e? da|^coffee day|^cafe day|starbucks|barista|blue tokai|third wave|chai point|chaayos|mccaf|mc ?donald|pizza hut|domino|kfc|subway|burger king|hard rock|paradise$|chutneys|k?rith?unga|kritunga|barbeque nation|absolute barbecue|haldiram|bikanervala|pista house|cream stone|california burrito|mainland china|the study sip|ohri'
+# They bake or sell desserts themselves, so they are rivals more than buyers
+rivals: 'bak(e|ery|ers|ing)|bekary|\bcakes?\b|sweets?\b|mithai|dess?ert|chocolate room|pastr|ice ?-?cream|icecream|waffle|wafl|labonel|con[cç]u|churrolto|almond house|monginis|niloufer|nilofer|karachi'
+# Low-price counters and closed canteens
+poor_fit: 'tiffin|tiffen|canteen|\bmess\b|tea (stall|point|house|and)|^tea|dhaba|dabha|curry|food (court|point)|darshini|juice|\bspa\b|guest house'
+# Shops, services, buildings and labs mapped as offices
+not_offices: 'airtel|vodafone|bsnl|\bidea\b|muthoot|courier|seva|gas (agency|company)|chit fund|training|course|\bseo\b|sro$|ion digital|apart|quarters|exam|prometric|visa finger|detective|radium|restaurant|food|spice|beverages|cafe|dairy|park$|insurance|housing finance|overseas|phase [23]$|building [23]$|[^\x00-\x7f]'
