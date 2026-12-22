@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The morning run: Hyderabad</title>
+<meta name="description" content="A dessert kitchen has 120 sales pitches and one rider. Choose the streets, then watch the morning delivery.">
+<style>
+:root{--cream:#fff5e1;--paper:#fffdf7;--cocoa:#2e1a12;--mid:#7a5c4a;--line:#e6d2b3;--cherry:#b92a35;--leaf:#4c6623;--caramel:#e9a23b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--cocoa);font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+h1,h2,h3{font-family:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;line-height:1.12;font-weight:700;margin:0;text-wrap:balance}
+h1{font-size:clamp(2rem,4.6vw,3.5rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.6rem,3vw,2.3rem);letter-spacing:-.01em}
+h3{font-size:1.15rem}
+p{margin:.6em 0;max-width:66ch}
+button,select,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--cherry);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+header{padding:30px 0 20px}
+header p{font-size:1.1rem;color:#543a2c}
+.game{display:grid;grid-template-columns:minmax(0,1fr) 350px;gap:20px;align-items:start}
+.slab{position:relative;border-radius:26px;overflow:hidden;background:#3a1f14;box-shadow:inset 0 0 0 2px #5d3521,0 12px 0 #22110a,0 26px 40px #2e1a1240}
+.slab canvas{display:block;width:100%;aspect-ratio:1.2;touch-action:manipulation;cursor:pointer}
+.clock{position:absolute;top:14px;left:14px;color:#fff5e1;background:#2a140be0;border-radius:14px;padding:10px 14px;font:700 2.3rem/1 Georgia,serif;font-variant-numeric:lining-nums tabular-nums;pointer-events:none}
+.clock small{display:block;font:500 .85rem/1.4 "Segoe UI",sans-serif;max-width:17em}
+.key{position:absolute;left:14px;bottom:14px;color:#fff5e1;font-size:.82rem;display:grid;gap:2px;background:#2a140be0;border-radius:12px;padding:8px 12px;pointer-events:none}
+.key i{display:inline-block;width:14px;height:6px;border-radius:3px;margin-right:7px;vertical-align:1px}
+.slip{background:var(--paper);padding:20px 20px 30px;position:relative;box-shadow:0 8px 20px #2e1a1222;clip-path:polygon(0 0,100% 0,100% calc(100% - 9px),95% 100%,90% calc(100% - 9px),85% 100%,80% calc(100% - 9px),75% 100%,70% calc(100% - 9px),65% 100%,60% calc(100% - 9px),55% 100%,50% calc(100% - 9px),45% 100%,40% calc(100% - 9px),35% 100%,30% calc(100% - 9px),25% 100%,20% calc(100% - 9px),15% 100%,10% calc(100% - 9px),5% 100%,0 calc(100% - 9px))}
+.slip label{display:block;font-size:.88rem;color:var(--mid);margin-top:10px}
+select,textarea,input[type=number]{width:100%;background:#fff;border:1.5px solid #c9ad8b;border-radius:9px;padding:8px 10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{background:#fff;border:1.5px solid #c9ad8b;border-radius:9px;padding:7px 12px}
+.btn:hover{background:#fbe9cb}
+.btn:disabled{opacity:.45;cursor:default}
+.ring{width:100%;background:var(--cherry);border:0;color:#fff;font-weight:700;font-size:1.08rem;padding:13px;border-radius:12px;margin-top:14px;box-shadow:0 4px 0 #7f1620}
+.ring:hover{background:#a3222c}
+.ring:active{transform:translateY(3px);box-shadow:0 1px 0 #7f1620}
+.ring:disabled{background:#c9ad8b;box-shadow:none}
+.days{display:flex;gap:4px;margin:8px 0 2px}
+.days i{flex:1;height:12px;border-radius:3px;background:#efdfc4}
+.days i.on{background:var(--caramel)}
+.bill{border-top:2px dashed #d5bd9b;margin-top:16px;padding-top:10px;min-height:174px}
+.bill dl{display:grid;grid-template-columns:1fr auto;margin:6px 0 0;gap:3px 10px;font-variant-numeric:tabular-nums}
+.bill dt{color:#543a2c}.bill dd{margin:0;font-weight:700;text-align:right}
+.bill .sum{border-top:1.5px solid var(--line);padding-top:5px;margin-top:3px}
+section.wrap{padding-top:64px;padding-bottom:6px}
+.trays{display:grid;gap:14px;margin-top:22px}
+.tray{display:grid;grid-template-columns:190px minmax(0,1fr) 190px;gap:18px;align-items:center;background:var(--paper);border-radius:14px;padding:14px 18px}
+.tray.you{background:#fbe3b6}
+.tray small{color:var(--mid);display:block}
+.boxes{display:flex;flex-wrap:wrap;gap:6px}
+.boxes svg{width:32px;height:32px}
+.money{text-align:right;font-variant-numeric:lining-nums tabular-nums}
+.money b{font:700 1.5rem/1.1 Georgia,serif;display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;margin-top:22px;align-items:start}
+.list{max-height:476px;overflow:auto;background:var(--paper);border-radius:14px;padding:8px}
+.list button{display:grid;grid-template-columns:1fr auto;gap:0 10px;width:100%;text-align:left;background:none;border:0;border-radius:9px;padding:8px 12px}
+.list button:hover{background:#fbeed5}
+.list button[aria-pressed=true]{background:var(--cocoa);color:#fff5e1}
+.list small{opacity:.8}
+.card{background:var(--paper);border-radius:14px;padding:20px 22px}
+.stages{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.stages button{border:1.5px solid #c9ad8b;background:#fff;border-radius:99px;padding:4px 13px}
+.stages button[aria-pressed=true]{background:var(--leaf);border-color:var(--leaf);color:#fff}
+textarea{min-height:142px;resize:vertical;line-height:1.5}
+.verdict{margin:12px 0 0;padding:12px 15px;border-radius:10px;background:#e8efd6}
+.verdict.bad{background:#fbdfd8}
+.verdict ul{margin:6px 0 0;padding-left:20px}
+mark{background:#fff;color:var(--cherry);font-weight:700;padding:0 4px;border-radius:4px}
+.bench{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.offer{background:var(--paper);border-radius:14px;padding:16px 20px}
+.offer output{font-weight:700;float:right}
+input[type=range]{width:100%;accent-color:var(--cherry);height:28px}
+.scale{position:relative;height:84px;margin:20px 0 0;background:var(--paper);border-radius:14px;overflow:hidden}
+.scale .zero{position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--cocoa)}
+.scale .bar{position:absolute;top:34px;height:16px;border-radius:8px;background:var(--caramel)}
+.scale .bar.good{background:var(--leaf)}.scale .bar.bad{background:var(--cherry)}
+.scale span{position:absolute;top:8px;font-size:.85rem;color:var(--mid)}
+.board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px}
+.col>h3{margin-bottom:8px}
+.task{background:var(--paper);border-radius:10px;padding:10px 13px;margin-bottom:8px;font-size:.94rem;line-height:1.4}
+.task b{color:var(--cherry);font-size:.84rem;display:block}
+.task small{color:var(--mid);display:block;margin-top:3px}
+table{border-collapse:collapse;width:100%;margin-top:16px;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--mid)}
+td.top{font-weight:700;color:var(--leaf)}
+.scroll{overflow-x:auto}
+footer{margin-top:60px;background:var(--cocoa);color:#f0dcc0;padding:34px 0 44px;font-size:.94rem}
+footer a{color:#ffd48a}
+@media(max-width:960px){.game,.two{grid-template-columns:minmax(0,1fr)}.board{grid-template-columns:1fr 1fr}.tray{grid-template-columns:minmax(0,1fr) auto}.boxes{grid-column:1/-1;grid-row:2}}
+@media(max-width:560px){.wrap{padding:0 14px}.board,.bench{grid-template-columns:minmax(0,1fr)}.slab canvas{aspect-ratio:.92}.clock{font-size:1.7rem}.key{font-size:.74rem}.boxes svg{width:26px;height:26px}section.wrap{padding-top:46px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Sell by the street, not by the list</h1>
+  <p id="lead"></p>
+</header>
+<main>
+<div class="wrap game">
+  <div class="slab">
+    <canvas id="map" role="img" aria-label="Hyderabad drawn as a slab of brownie, with buyers as sprinkles. Use the area menu beside it to add days without a mouse."></canvas>
+    <div class="clock" id="clock"></div>
+    <div class="key" aria-hidden="true"><span><i style="background:#ff6b6b"></i>café</span><span><i style="background:#b9d56a"></i>restaurant</span><span><i style="background:#9fd0ff"></i>office</span><span><i style="background:#ffc861"></i>on your plan</span></div>
+  </div>
+  <div class="slip">
+    <h3>Two weeks of pitching</h3>
+    <label for="kitchen">Kitchen in</label><select id="kitchen"></select>
+    <div class="days" id="days" aria-hidden="true"></div>
+    <div id="left" aria-live="polite"></div>
+    <label for="area">Add a day in</label>
+    <div class="row" style="margin-top:0;flex-wrap:nowrap"><select id="area"></select><button class="btn" id="add">Add</button></div>
+    <div class="row"><button class="btn" id="undo">Undo</button><button class="btn" id="clear">Clear</button></div>
+    <label>Or fill all ten days</label>
+    <div class="row" style="margin-top:4px"><button class="btn" data-fill="list">Café list</button><button class="btn" data-fill="near">Nearest</button><button class="btn" data-fill="street">Street plan</button></div>
+    <button class="ring" id="ring">Run a morning</button>
+    <div class="bill" id="bill" aria-live="polite"></div>
+  </div>
+</div>
+
+<section class="wrap">
+  <h2 id="trayh"></h2>
+  <p id="trayp"></p>
+  <div class="trays" id="trays"></div>
+</section>
+
+<section class="wrap">
+  <h2>Every door becomes an account</h2>
+  <p id="crmp"></p>
+  <div class="row"><select id="day" aria-label="Pitching day" style="width:auto;max-width:100%"></select><button class="btn" id="csv">Download for a CRM</button></div>
+  <div class="two">
+    <div class="list" id="list"></div>
+    <div class="card" id="card"></div>
+  </div>
+</section>
+
+<section class="wrap">
+  <h2>Did the offer work, or was it luck?</h2>
+  <p>Show offer A to some people and offer B to others. The bar is the range the true change could sit in. While it touches the middle line, keep testing.</p>
+  <div class="bench">
+    <div class="offer"><h3>Offer A</h3><label>Saw it <output id="o0"></output><input type="range" id="e0" min="20" max="3000" step="20" value="400"></label><label>Ordered <output id="o1"></output><input type="range" id="e1" min="0" max="50" step="0.5" value="10"></label></div>
+    <div class="offer"><h3>Offer B</h3><label>Saw it <output id="o2"></output><input type="range" id="e2" min="20" max="3000" step="20" value="400"></label><label>Ordered <output id="o3"></output><input type="range" id="e3" min="0" max="50" step="0.5" value="13"></label></div>
+  </div>
+  <div class="scale" id="scale"></div>
+  <p id="verdict" aria-live="polite" style="font-size:1.1rem"></p>
+</section>
+
+<section class="wrap">
+  <h2>The first 14 days</h2>
+  <p>A task counts as done only when there is something to show for it. The same board is a CSV file that Asana can import.</p>
+  <div class="board" id="board"></div>
+</section>
+
+<section class="wrap">
+  <h2>Where this could be wrong</h2>
+  <p id="wrong"></p>
+  <div class="scroll"><table id="what"></table></div>
+  <p><b>Real:</b> every place on the map, from OpenStreetMap, December 2026. <b>Guessed:</b> the kitchen's area, win rates, order values, margin, riding speed and time per stop. All of them sit in one settings file.</p>
+  <p>Distances are straight lines lengthened by 40%, not real roads. Each win is treated as an order every morning. The café list looks better with more riders, but each rider adds a wage that is not counted here. Nobody on the map has been contacted.</p>
+</section>
+</main>
+<footer><div class="wrap">Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, Open Database Licence. An independent project, not connected to any business shown. <a href="https://github.com/harshpaswanpro/dessert-sales-desk">Code and method</a></div></footer>
+<script>
+"use strict";
+const D=/*DATA*/null;
+const $=id=>document.getElementById(id),T=D.terms,L=D.leads,KY=110.7,KX=106.2,X=L.map(l=>l[1]*KX),Y=L.map(l=>l[0]*KY);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const rs=v=>(v<0?"−":"")+"₹"+Math.abs(Math.round(v)).toLocaleString("en-IN"),still=matchMedia("(prefers-reduced-motion:reduce)").matches;
+const chance=D.kinds.map(k=>T.kinds[k].wins),earn=D.kinds.map(k=>T.kinds[k].order*T.margin),COL=["#ff6b6b","#b9d56a","#9fd0ff"];
+const S={k:Object.keys(D.kitchens)[0],days:[],from:"yours",hover:null,ride:null,stage:{},pick:null,text:{}};
+
+/* the same sums as mornings.py */
+function roll(i,d){let a=(Math.imul(i+1,1000003)+Math.imul(d+1,7919))>>>0;a=(a+0x6D2B79F5)|0;let t=Math.imul(a^a>>>15,1|a);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}
+const far=(i,j)=>Math.hypot(Y[i]-Y[j],X[i]-X[j]);
+function home(i){const k=D.kitchens[S.k].at;return Math.hypot(Y[i]-k[0]*KY,X[i]-k[1]*KX)*T.run.detour}
+function ride(stops){
+  const road=(a,b)=>a<0?home(b):far(a,b)*T.run.detour,left=[...stops],o=[];let at=-1;
+  while(left.length){let b=0;for(let i=1;i<left.length;i++)if(road(at,left[i])<road(at,left[b]))b=i;at=left.splice(b,1)[0];o.push(at)}
+  for(let better=true;better;){better=false;for(let i=0;i<o.length-1;i++){const p=i?o[i-1]:-1;for(let j=i+1;j<o.length;j++){
+    const e=j+1<o.length,was=road(p,o[i])+(e?road(o[j],o[j+1]):0),now=road(p,o[j])+(e?road(o[i],o[j+1]):0);
+    if(now<was-1e-9){o.splice(i,j-i+1,...o.slice(i,j+1).reverse());better=true}}}}
+  let clock=0,km=0,good=0;const at_=[];
+  o.forEach((s,i)=>{const leg=road(i?o[i-1]:-1,s);km+=leg;clock+=leg/T.run.kmh*60;at_.push(clock);if(clock<=T.run.minutes)good++;clock+=T.run.minutes_per_stop});
+  if(o.length)km+=home(o[o.length-1]);
+  return{o,at:at_,km,good,money:o.slice(0,good).reduce((a,s)=>a+earn[L[s][2]],0)-km*T.run.rs_per_km}
+}
+const morning=(plan,m)=>ride(plan.filter(i=>roll(i,m)<chance[L[i][2]]));
+function judge(plan){const p=[...plan].sort((a,b)=>a-b),r={orders:0,on_time:0,km:0,earns:0},n=T.mornings;
+  for(let m=0;m<n;m++){const d=morning(p,m);r.orders+=d.o.length;r.on_time+=d.good;r.km+=d.km;r.earns+=d.money}
+  for(const k in r)r[k]/=n;return r}
+function street(c){const got=new Set(S.days.flat());return L.map((_,i)=>i).filter(i=>!got.has(i)).map(i=>[far(c,i),i]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).slice(0,T.pitches_per_day).map(a=>a[1])}
+const common=a=>{const n={};a.forEach(v=>n[v]=(n[v]||0)+1);return Object.keys(n).sort((x,y)=>n[y]-n[x]||(x<y?-1:1))[0]};
+const where=d=>D.areas[common(d.map(i=>L[i][3]))];
+const chop=p=>Array.from({length:T.days},(_,d)=>p.slice(d*T.pitches_per_day,(d+1)*T.pitches_per_day));
+
+/* the slab */
+const cv=$("map"),g=cv.getContext("2d"),base=document.createElement("canvas");let W=0,H=0,R=1,sc=1,ox=0,oy=0;
+const x0=Math.min(...X),x1=Math.max(...X),y0=Math.min(...Y),y1=Math.max(...Y);
+const px=i=>(X[i]-x0)*sc+ox,py=i=>(y1-Y[i])*sc+oy,gx=o=>(o*KX-x0)*sc+ox,gy=a=>(y1-a*KY)*sc+oy;
+function rnd(n){let a=n*7919;return()=>{a=(a*16807+11)%2147483647;return a/2147483647}}
+function bake(){
+  const b=cv.getBoundingClientRect();if(!b.width)return;R=Math.min(devicePixelRatio||1,2);W=b.width;H=b.height;cv.width=base.width=W*R;cv.height=base.height=H*R;
+  const pad=16;sc=Math.min((W-2*pad)/(x1-x0),(H-2*pad)/(y1-y0));ox=(W-(x1-x0)*sc)/2;oy=(H-(y1-y0)*sc)/2;
+  const c=base.getContext("2d");c.setTransform(R,0,0,R,0,0);
+  const f=c.createRadialGradient(W*.45,H*.4,20,W*.5,H*.5,W*.75);f.addColorStop(0,"#4d2a1a");f.addColorStop(1,"#2f170e");c.fillStyle=f;c.fillRect(0,0,W,H);
+  const r=rnd(5);for(let i=0;i<W*H/160;i++){const x=r()*W,y=r()*H,s=r()*2.3;c.fillStyle=r()<.5?"#1f0e0866":"#7a452b40";c.beginPath();c.ellipse(x,y,s*1.5,s,r()*3,0,7);c.fill()}
+  c.strokeStyle="#1d0c0670";c.lineWidth=1;for(let i=0;i<34;i++){let x=r()*W,y=r()*H;c.beginPath();c.moveTo(x,y);for(let k=0;k<5;k++)c.lineTo(x+=(r()-.5)*42,y+=(r()-.5)*30);c.stroke()}
+  c.lineJoin=c.lineCap="round";
+  const path=l=>{c.beginPath();for(let i=0;i<l.length;i+=2)c.lineTo(gx(l[i]),gy(l[i+1]))};
+  for(const[k,l]of D.roads)if(k==="w"){path(l);c.closePath();c.fillStyle="#4a4d8f";c.fill();c.strokeStyle="#8b8fd0";c.lineWidth=1;c.stroke()}
+  c.strokeStyle="#e9d3b033";c.lineWidth=1.1;for(const[k,l]of D.roads)if(k==="s"){path(l);c.stroke()}
+  const w=Math.max(1.6,W/380);
+  c.strokeStyle="#1a0a0577";c.lineWidth=w+1.6;c.save();c.translate(.8,1.8);for(const[k,l]of D.roads)if(k==="b"){path(l);c.stroke()}c.restore();
+  c.strokeStyle="#d9c19c";c.lineWidth=w;for(const[k,l]of D.roads)if(k==="b"){path(l);c.stroke()}
+  draw();
+}
+function sprinkle(i,big){const x=px(i),y=py(i),a=(i*2.399)%3.14,l=big?5.2:3.4;g.beginPath();g.moveTo(x-Math.cos(a)*l,y-Math.sin(a)*l);g.lineTo(x+Math.cos(a)*l,y+Math.sin(a)*l);g.stroke()}
+function box(x,y,s,melt,pop){g.save();g.translate(x,y);g.scale(pop,pop);
+  if(melt){g.fillStyle="#f6e6cb";g.beginPath();g.ellipse(0,s*.3,s*1.35,s*.6,0,0,7);g.fill();g.fillStyle="#8b4a2b";g.beginPath();g.ellipse(-s*.1,s*.1,s*.8,s*.4,.2,0,7);g.fill()}
+  else{g.fillStyle="#fff5e1";g.fillRect(-s,-s,s*2,s*2);g.fillStyle="#8b4a2b";g.fillRect(-s*.7,-s*.7,s*1.4,s*1.4);g.fillStyle="#ff6b6b";g.beginPath();g.arc(0,0,s*.3,0,7);g.fill()}g.restore()}
+function tag(x,y,t){g.font="600 13px Segoe UI,sans-serif";const w=g.measureText(t).width+16;x=Math.max(6,Math.min(W-w-6,x-w/2));y=y<44?y+22:y-34;g.fillStyle="#fff5e1";g.beginPath();g.roundRect(x,y,w,25,7);g.fill();g.fillStyle="#2e1a12";g.fillText(t,x+8,y+17)}
+function draw(){
+  if(!W)return;g.setTransform(1,0,0,1,0,0);g.drawImage(base,0,0);g.setTransform(R,0,0,R,0,0);g.lineCap=g.lineJoin="round";
+  const got=new Set(S.days.flat()),run=S.ride,dim=run?.35:.95;
+  g.globalAlpha=dim;g.lineWidth=2.6;for(let k=0;k<3;k++){g.strokeStyle=COL[k];L.forEach((l,i)=>{if(l[2]===k&&!got.has(i))sprinkle(i)})}
+  g.globalAlpha=run?.55:1;
+  for(const i of got){g.strokeStyle="#ffc861";g.lineWidth=8.5;sprinkle(i,1);g.strokeStyle="#2f170e";g.lineWidth=5.4;sprinkle(i,1);g.strokeStyle=COL[L[i][2]];g.lineWidth=3.6;sprinkle(i,1)}
+  g.globalAlpha=1;
+  const k=D.kitchens[S.k].at,hx=gx(k[1]),hy=gy(k[0]);
+  if(run){
+    const{d,t}=run,end=T.run.minutes;let x=hx,y=hy;g.beginPath();g.moveTo(x,y);
+    for(let i=0;i<d.o.length;i++){const s=i?d.at[i-1]+T.run.minutes_per_stop:0,e=d.at[i],a=t<=s?0:Math.min(1,(t-s)/(e-s||1e-9)),nx=px(d.o[i]),ny=py(d.o[i]);if(!a)break;const u=x+(nx-x)*a,v=y+(ny-y)*a;g.lineTo(u,v);x=u;y=v;if(a<1)break}
+    g.strokeStyle="#6e3d08";g.lineWidth=8;g.stroke();g.strokeStyle="#e9a23b";g.lineWidth=5;g.stroke();g.strokeStyle="#ffe0a0";g.lineWidth=1.4;g.stroke();
+    d.o.forEach((s,i)=>{const there=t>=d.at[i],late=d.at[i]>end&&t>end;box(px(s),py(s),7,late,1);if(there&&!late){g.fillStyle="#6f9a2c";g.beginPath();g.arc(px(s)+8,py(s)-8,7,0,7);g.fill();g.strokeStyle="#fff";g.lineWidth=2;g.beginPath();g.moveTo(px(s)+5,py(s)-8);g.lineTo(px(s)+7.5,py(s)-5.6);g.lineTo(px(s)+11.4,py(s)-10.6);g.stroke()}});
+    g.fillStyle="#b92a35";g.strokeStyle="#fff5e1";g.lineWidth=3;g.beginPath();g.arc(x,y,8,0,7);g.fill();g.stroke();
+  }
+  g.fillStyle="#fff5e1";g.strokeStyle="#b92a35";g.lineWidth=3;g.beginPath();g.moveTo(hx-10,hy+8);g.lineTo(hx-10,hy-3);g.lineTo(hx,hy-13);g.lineTo(hx+10,hy-3);g.lineTo(hx+10,hy+8);g.closePath();g.fill();g.stroke();
+  if(S.hover&&!run){g.strokeStyle="#fff";g.lineWidth=2;for(const i of S.hover.d){g.beginPath();g.arc(px(i),py(i),8,0,7);g.stroke()}tag(px(S.hover.c),py(S.hover.c),S.hover.t)}
+}
+function nearest(e){const b=cv.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;let c=0,m=1e9;L.forEach((_,i)=>{const d=Math.hypot(px(i)-x,py(i)-y);if(d<m){m=d;c=i}});return c}
+cv.addEventListener("pointermove",e=>{if(e.pointerType==="touch"||S.ride)return;const c=nearest(e),day=S.days.findIndex(d=>d.includes(c));
+  if(day>=0)S.hover={c,d:S.days[day],t:`Day ${day+1}: ${where(S.days[day])}. Click to remove`};
+  else if(S.days.length<T.days){const d=street(c);S.hover={c,d,t:`Day ${S.days.length+1}: ${d.length} doors around ${where(d)}`}}else S.hover={c,d:[c],t:"All ten days are planned"};
+  draw()});
+cv.addEventListener("pointerleave",()=>{S.hover=null;draw()});
+cv.addEventListener("click",e=>{if(S.ride){if(!S.ride.on){S.ride=null;slip();draw()}return}const c=nearest(e),day=S.days.findIndex(d=>d.includes(c));day>=0?change(S.days.filter((_,i)=>i!==day)):add(c)});
+function add(c){if(S.days.length<T.days)change([...S.days,street(c)])}
+function change(days,from="yours"){S.days=days;S.from=from;S.ride=null;S.hover=null;S.pick=null;slip();trays();crm();draw()}
+
+/* the order slip */
+function slip(){
+  const n=S.days.length;$("days").innerHTML=Array.from({length:T.days},(_,i)=>`<i class="${i<n?"on":""}"></i>`).join("");
+  $("left").textContent=n?`${n*T.pitches_per_day} doors on the plan, ${T.days-n} day${T.days-n===1?"":"s"} left`:"Click the slab: each click plans one day, 12 doors";
+  $("undo").disabled=$("clear").disabled=!n;$("add").disabled=n>=T.days;$("ring").disabled=!n;bill();time(0)
+}
+const hhmm=t=>{const[h,m]=T.run.leaves.split(":").map(Number),v=h*60+m+Math.floor(t);return`${String(v/60|0).padStart(2,"0")}:${String(v%60).padStart(2,"0")}`};
+function time(t){const r=S.ride;$("clock").innerHTML=hhmm(t)+`<small>${r?t>T.run.minutes?"Past 11:00. What is still on the scooter has melted.":"Boxes must land before 11:00":""}</small>`}
+function bill(){
+  const r=S.ride;if(!r||r.on){$("bill").innerHTML=r?"<b>On the road…</b>":"<b>No morning run yet</b><p>Plan some doors, then send the rider.</p>";return}
+  const d=r.d,avg=judge(S.days.flat());
+  $("bill").innerHTML=`<b>This morning</b><dl><dt>Doors that said yes</dt><dd>${d.o.length}</dd><dt>Boxes on time</dt><dd>${d.good}</dd><dt>Melted</dt><dd>${d.o.length-d.good}</dd><dt>Road</dt><dd>${d.km.toFixed(0)} km</dd><dt class="sum">Earned</dt><dd class="sum">${rs(d.money)}</dd></dl><p style="margin-bottom:0">Average of ${T.mornings} mornings with this plan: <b>${rs(avg.earns)}</b>. Click the slab to change the plan.</p>`
+}
+let turn=0;
+function go(){
+  const plan=S.days.flat().sort((a,b)=>a-b);if(!plan.length)return;let d,k=0;do d=morning(plan,turn++%T.mornings);while(!d.o.length&&k++<50);
+  if(!d.o.length)return;
+  const last=d.at[d.at.length-1],end=T.run.minutes,me=S.ride={d,t:0,on:true};S.hover=null;$("ring").disabled=true;bill();
+  const done=()=>{me.t=Math.max(last,0)+1;me.on=false;$("ring").disabled=false;time(me.t-1);bill();draw()};
+  if(still)return done();
+  const a=Math.min(last,end),b=Math.max(0,last-end),A=1200+a*32,B=b?1200+Math.min(b*9,2200):0,t0=performance.now();
+  (function step(now){if(S.ride!==me)return;const q=now-t0;if(q>=A+B)return done();me.t=q<A?a*q/A:end+b*(q-A)/B;time(me.t);draw();requestAnimationFrame(step)})(t0)
+}
+
+/* three trays */
+const ICON=(melt)=>melt?'<svg viewBox="0 0 32 32"><ellipse cx="16" cy="22" rx="14" ry="7" fill="#ead4b4"/><ellipse cx="15" cy="20" rx="8" ry="4.4" fill="#a8734f"/></svg>':'<svg viewBox="0 0 32 32"><rect x="2" y="4" width="28" height="25" rx="4" fill="#e9a23b"/><rect x="6" y="8" width="20" height="17" rx="2" fill="#5c301d"/><circle cx="16" cy="16" r="4" fill="#c5303c"/></svg>';
+const NAME={list:["Down a café list","120 cafés, A to Z"],near:["Nearest the kitchen","the 120 closest doors"],street:["Street by street","the ten best clusters"]};
+function trays(){
+  const s=D.kitchens[S.k].scores,row=(n,sub,p,you)=>{const a=Math.round(p.on_time),b=Math.max(0,Math.round(p.orders)-a);
+    return`<div class="tray${you?" you":""}"><div><h3>${n}</h3><small>${sub}</small></div><div class="boxes" role="img" aria-label="${a} boxes on time, ${b} melted">${ICON(0).repeat(a)}${ICON(1).repeat(b)}</div><div class="money"><b>${rs(p.earns)}</b><small>a morning, ${Math.round(p.km)} km</small></div></div>`};
+  const mine=S.days.length&&S.from==="yours"?row("Your plan",`${S.days.length*T.pitches_per_day} doors`,judge(S.days.flat()),1):"";
+  $("trays").innerHTML=mine+["street","near","list"].map(k=>row(...NAME[k],s[k])).join("");
+  $("trayh").textContent=s.list.orders>s.street.orders&&s.street.earns>s.list.earns?"The list that wins most orders earns the least":"The same 120 pitches, three ways";
+  $("trayp").textContent=`From ${S.k}, working down a list of cafés wins ${s.list.orders.toFixed(0)} orders a morning, but they are scattered over the whole city and one rider lands only ${s.list.on_time.toFixed(0)} in time. The street plan wins ${s.street.orders.toFixed(0)} and lands ${s.street.on_time.toFixed(0)}. Each picture is the average of ${T.mornings} mornings.`
+}
+
+/* accounts and the message checker */
+const MONTH=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],DAY=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+const date=n=>{const d=new Date(D.start+"T00:00:00Z");d.setUTCDate(d.getUTCDate()+n);return d},nice=d=>`${DAY[d.getUTCDay()]} ${d.getUTCDate()} ${MONTH[d.getUTCMonth()]}`,iso=d=>d.toISOString().slice(0,10),off=d=>Math.floor(d/5)*7+d%5;
+const plan=()=>S.days.length?S.days:D.kitchens[S.k].days,arrives=hhmm(T.run.minutes);
+const first=(i,n)=>`Hello, is this ${L[i][4]}? I'm calling from a dessert kitchen in ${S.k}. We make brownies, tres leches and kunafa for cafes and offices, delivered by ${arrives} in the morning. We are visiting ${n} places around ${D.areas[L[i][3]]} that day. May I bring a small tasting box for whoever chooses your desserts?`;
+const rx=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+function check(msg,name,facts){
+  const flat=s=>s.toLowerCase().replaceAll("’","'"),low=flat(msg),out=[];
+  if(!low.includes(flat(name)))out.push([name,"the account's own name is missing"]);
+  for(const m of msg.match(/\[[^\]]*\]|\{[^}]*\}|\bXX+\b/g)||[])out.push([m,"a blank was left unfilled"]);
+  for(const n of new Set(msg.replace(new RegExp(rx(name),"gi")," ").match(/\d[\d,]*(?::\d\d)?(?:\.\d+)?%?/g)||[]))if(!facts.includes(n.replace(/[,.]+$/,"")))out.push([n,"no record backs this number"]);
+  for(const[w,why]of[[D.rules.praise,"praise without proof"],[D.rules.stock,"stock phrase"]])for(const p of w)if(new RegExp(`(?<![\\p{L}\\p{N}_])${rx(p)}(?![\\p{L}\\p{N}_])`,"u").test(low))out.push([p,why]);
+  if(!msg.includes("?"))out.push(["?","it asks for nothing"]);
+  const c=msg.trim().split(/\s+/).length;if(c>D.rules.words)out.push([c+" words",`longer than ${D.rules.words} words`]);
+  return out
+}
+function crm(){
+  const p=plan(),sel=$("day"),old=Math.min(+sel.value||0,p.length-1);
+  $("crmp").textContent=`${S.days.length?"Your plan":"The street plan"} is a working call list: who to visit, on which day, and what to say. The checker stops a message that makes a claim nobody can back up.`;
+  sel.innerHTML=p.map((d,i)=>`<option value="${i}">Day ${i+1}, ${nice(date(off(i)))}: ${esc(where(d))}</option>`).join("");sel.value=old;people()
+}
+function people(){
+  const d=plan()[+$("day").value];if(!d.includes(S.pick))S.pick=d.find(i=>L[i][2]===0)??d[0];
+  $("list").innerHTML=d.map(i=>`<button data-i="${i}" aria-pressed="${i===S.pick}"><span>${esc(L[i][4])}</span><small>${S.stage[i]||D.stages[0]}</small><small>${D.kinds[L[i][2]]}, ${esc(D.areas[L[i][3]])}</small></button>`).join("");card()
+}
+function card(){
+  const i=S.pick,day=+$("day").value,n=plan()[day].length,when=off(day);
+  $("card").innerHTML=`<h3>${esc(L[i][4])}</h3><p style="margin:.2em 0">Pitch ${nice(date(when))}. Follow up ${nice(date(when+2))}, ${nice(date(when+5))} and ${nice(date(when+10))}.</p><div class="stages" role="group" aria-label="Stage">${D.stages.map(s=>`<button aria-pressed="${s===(S.stage[i]||D.stages[0])}">${s}</button>`).join("")}</div><label for="msg">First message</label><textarea id="msg"></textarea><div class="row"><button class="btn" id="hype">Try a careless draft</button><button class="btn" id="reset">Put the checked one back</button></div><div id="says" aria-live="polite"></div>`;
+  $("msg").value=S.text[i]??first(i,n);
+  const say=()=>{const bad=check($("msg").value,L[i][4],[String(n),T.run.leaves,arrives]);$("says").innerHTML=`<div class="verdict${bad.length?" bad":""}">${bad.length?`<b>Fix ${bad.length} thing${bad.length>1?"s":""} before sending</b><ul>${bad.map(b=>`<li><mark>${esc(b[0])}</mark> ${esc(b[1])}</li>`).join("")}</ul>`:"<b>Ready to send.</b> Every number has a source, and it asks for one thing."}</div>`};
+  $("msg").oninput=()=>{S.text[i]=$("msg").value;say()};
+  $("hype").onclick=()=>{$("msg").value=S.text[i]="I hope this message finds you well! We make the best desserts in Hyderabad, loved by 500+ cafes. Our irresistible brownies are guaranteed to boost your sales by 30%. Let's elevate your menu, [Owner name].";say()};
+  $("reset").onclick=()=>{delete S.text[i];$("msg").value=first(i,n);say()};
+  $("card").querySelectorAll(".stages button").forEach(b=>b.onclick=()=>{S.stage[i]=b.textContent;$("card").querySelectorAll(".stages button").forEach(c=>c.setAttribute("aria-pressed",c===b));$("list").querySelector(`[data-i="${i}"] small`).textContent=b.textContent});say()
+}
+$("list").onclick=e=>{const b=e.target.closest("button");if(!b)return;S.pick=+b.dataset.i;$("list").querySelectorAll("button").forEach(c=>c.setAttribute("aria-pressed",c===b));card()};
+$("day").onchange=people;
+$("csv").onclick=()=>{const q=v=>{v=String(v);if(/^[=+\-@]/.test(v))v="'"+v;return`"${v.replaceAll('"','""')}"`},rows=[["Company name","City","Area","Type","Stage","Pitch date","Follow-up 1","Follow-up 2","Follow-up 3","First message"]];
+  plan().forEach((d,k)=>d.forEach(i=>rows.push([L[i][4],"Hyderabad",D.areas[L[i][3]],D.kinds[L[i][2]],S.stage[i]||D.stages[0],...[0,2,5,10].map(n=>iso(date(off(k)+n))),S.text[i]??first(i,d.length)])));
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["\ufeff"+rows.map(r=>r.map(q).join(",")).join("\r\n")],{type:"text/csv"}));a.download="crm_accounts.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+
+/* the offer test, as in experiment.py */
+function test(){
+  const[sa,ra,sb,rb]=[0,1,2,3].map(i=>+$("e"+i).value),a=Math.round(sa*ra/100),b=Math.round(sb*rb/100);
+  $("o0").textContent=sa.toLocaleString("en-IN");$("o1").textContent=`${a} (${ra}%)`;$("o2").textContent=sb.toLocaleString("en-IN");$("o3").textContent=`${b} (${rb}%)`;
+  const p=(a+1)/(sa+2),q=(b+1)/(sb+2),w=1.96*Math.sqrt(p*(1-p)/(sa+2)+q*(1-q)/(sb+2)),lo=q-p-w,hi=q-p+w,span=.25,at=v=>50+Math.max(-1,Math.min(1,v/span))*48;
+  $("scale").innerHTML=`<span style="left:14px">B is worse</span><span style="right:14px">B is better</span><i class="bar ${lo>0?"good":hi<0?"bad":""}" style="left:${at(lo)}%;width:${Math.max(.6,at(hi)-at(lo))}%"></i><i class="zero"></i>`;
+  const f=v=>(v>0?"+":v<0?"−":"")+Math.abs(v*100).toFixed(1);let t=`<b>${lo>0?"B is better.":hi<0?"B is worse.":"Too early to say."}</b> The true change is probably between ${f(lo)} and ${f(hi)} points.`;
+  const base=a/sa,lift=Math.abs(b/sb-a/sa);if(lo<=0&&hi>=0&&lift>.004&&base>0&&base<1){const n=base+(b/sb-base),N=Math.ceil(2.8016**2*(base*(1-base)+n*(1-n))/lift**2);t+=` To be fairly sure of a gap this size, show each offer to about ${N.toLocaleString("en-IN")} people.`}
+  $("verdict").innerHTML=t
+}
+[0,1,2,3].forEach(i=>$("e"+i).oninput=test);
+
+/* the rest */
+$("board").innerHTML=["Audit","Build","Ship","Pitch"].map(c=>`<div class="col"><h3>${c}</h3>${D.board.filter(t=>t[1]===c).map(t=>{const n=Math.round((Date.parse(t[2])-Date.parse(D.start))/864e5)+1;return`<div class="task"><b>Day ${n}</b>${esc(t[0])}${c==="Pitch"?"":`<small>${esc(t[3])}</small>`}</div>`}).join("")}</div>`).join("");
+{const s=D.summary,k=["list","near","street"],row=(n,p)=>{const top=Math.max(...k.map(i=>p[i].earns));return`<tr><td>${esc(n)}</td>${k.map(i=>`<td class="${p[i].earns===top?"top":""}">${rs(p[i].earns)}</td>`).join("")}</tr>`};
+  const all=[...Object.entries(s.kitchens).map(([n,p])=>[`Kitchen in ${n}`,p]),...s.what_if.map(w=>[w.change,w.plans])],won=all.filter(a=>a[1].street.earns>=Math.max(a[1].list.earns,a[1].near.earns)).length;
+  $("what").innerHTML=`<tr><th scope="col">If this changed</th><th scope="col">Café list</th><th scope="col">Nearest</th><th scope="col">Street plan</th></tr>`+all.map(a=>row(...a)).join("");
+  $("wrong").textContent=`I moved the kitchen and changed the guesses, then planned again. The street plan earned most in ${won} of ${all.length} cases. The size of its lead changes a lot, so treat the rupees as a comparison, not a forecast.`;
+  $("lead").textContent=`A dessert kitchen in Hyderabad has ${s.pitches} sales pitches to spend and one rider. ${s.leads.toLocaleString("en-IN")} real cafés, restaurants and offices could say yes. Choose the streets, send the rider at ${T.run.leaves}, and get the boxes there before they melt.`}
+$("kitchen").innerHTML=Object.keys(D.kitchens).map(k=>`<option>${esc(k)}</option>`).join("");
+$("area").innerHTML=D.areas.map((a,i)=>`<option value="${i}">${esc(a)}</option>`).join("");
+$("kitchen").onchange=e=>{S.k=e.target.value;change(S.from==="yours"?S.days:fill(S.from),S.from)};
+$("add").onclick=()=>{const a=+$("area").value,got=new Set(S.days.flat()),m=L.map((_,i)=>i).filter(i=>L[i][3]===a&&!got.has(i));const all=L.map((_,i)=>i).filter(i=>L[i][3]===a);add((m.length?m:all).map(i=>[all.reduce((s,j)=>s+far(i,j),0),i]).sort((p,q)=>p[0]-q[0]||p[1]-q[1])[0][1])};
+$("undo").onclick=()=>change(S.days.slice(0,-1));$("clear").onclick=()=>change([]);
+const fill=k=>k==="street"?D.kitchens[S.k].days.map(d=>[...d]):chop(D.kitchens[S.k][k]);
+document.querySelectorAll("[data-fill]").forEach(b=>b.onclick=()=>change(fill(b.dataset.fill),b.dataset.fill));
+$("ring").onclick=go;
+slip();trays();crm();test();new ResizeObserver(bake).observe(cv);bake();
+</script>
+</body>
+</html>
