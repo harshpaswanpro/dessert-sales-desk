@@ -6,11 +6,15 @@
 
 A B2B sales plan built on 1,253 real cafés, restaurants and offices. It comes with a CRM import file, a 14-day task board, a message checker and a page where you plan the streets yourself.
 
-### [▶ Try it live](https://harshpaswanpro.github.io/dessert-sales-desk/)
+### [▶ Send the rider](https://harshpaswanpro.github.io/dessert-sales-desk/) · [Open the real map](https://harshpaswanpro.github.io/dessert-sales-desk/tool/)
 
-[![Hyderabad as a slab of brownie: streets are chosen, the rider leaves a caramel trail and late boxes melt](assets/slab.gif)](https://harshpaswanpro.github.io/dessert-sales-desk/)
+[![A city made of cake on a brownie, with caramel roads and a red scooter](assets/slab3d.jpg)](https://harshpaswanpro.github.io/dessert-sales-desk/)
 
-The city is a slab of brownie and the buyers are sprinkles. Click a street to plan a day, then run a morning. The rider leaves at 08:00 and whatever is not delivered by 11:00 melts. The page is one file, [`docs/index.html`](docs/index.html), so it also works offline.
+Pick a sales plan, then watch one rider deliver before everything melts at eleven. The numbers come from the full tool behind it:
+
+[![Hyderabad as a slab of brownie: streets are chosen, the rider leaves a caramel trail and late boxes melt](assets/slab.gif)](https://harshpaswanpro.github.io/dessert-sales-desk/tool/)
+
+The city is a slab of brownie and the buyers are sprinkles. Click a street to plan a day, then run a morning. The rider leaves at 08:00 and whatever is not delivered by 11:00 melts. The full tool is one file, [`docs/tool/index.html`](docs/tool/index.html), so it also works offline.
 
 ## The answer
 
@@ -105,3 +109,7 @@ Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright
 An independent project, not connected to any business shown.
 
 **[See all my projects](https://harshpaswanpro.github.io/)** in one room.
+
+## The 3D place
+
+The entrance page is written with three.js. Its code is in `web/`. Build it with `npm install && npm run build`.

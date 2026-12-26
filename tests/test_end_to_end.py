@@ -39,9 +39,9 @@ def test_the_main_finding_holds_from_every_kitchen(built):
 
 
 def test_the_page_is_one_file_with_everything_inside(built):
-    html = (built / "docs" / "index.html").read_text(encoding="utf-8")
+    html = (built / "docs" / "tool" / "index.html").read_text(encoding="utf-8")
     data = json.loads(re.search(r"^const D=(.*);$", html, re.M).group(1))
-    assert len(data["leads"]) == summary(built)["leads"] and "<script src" not in html and "<link" not in html
+    assert len(data["leads"]) == summary(built)["leads"] and "<script src" not in html and "<link" not in html.replace('<link rel="canonical"', "")
     for kitchen in data["kitchens"].values():
         assert len({i for day in kitchen["days"] for i in day}) == 120
 

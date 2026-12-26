@@ -1,4 +1,4 @@
-"""dessertdesk run                       rebuild results/, assets/ and docs/index.html from data/
+"""dessertdesk run                       rebuild results/, assets/ and docs/tool/index.html from data/
 dessertdesk report crm_accounts.csv    a weekly note from a CRM file you have updated
 dessertdesk check "message" --name X   look for unproven claims in a message
 """
@@ -88,7 +88,7 @@ def run(root: Path) -> dict:
     text = json.dumps(summary, indent=2, ensure_ascii=False, allow_nan=False)
     (results / "summary.json").write_text(text + "\n", encoding="utf-8", newline="\n")
     charts.draw(root / "assets", summary)
-    site.write_page(root / "docs" / "index.html", site.page_data(leads, pd.read_csv(data / "roads.csv"), kitchens, board, cfg, summary))
+    site.write_page(root / "docs" / "tool" / "index.html", site.page_data(leads, pd.read_csv(data / "roads.csv"), kitchens, board, cfg, summary))
     return summary
 
 
