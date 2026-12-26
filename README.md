@@ -1,5 +1,7 @@
 # Dessert sales desk
 
+> **Which streets should a dessert kitchen sell to?** Sell by the street, not down a list. Ten good streets fit 11 morning drops into 47 km.
+
 **A dessert kitchen in Hyderabad can pitch 120 buyers in two weeks and has one rider. Who should it visit?**
 
 A B2B sales plan built on 1,253 real cafés, restaurants and offices. It comes with a CRM import file, a 14-day task board, a message checker and a page where you plan the streets yourself.
@@ -101,3 +103,5 @@ The 64 tests cover the filters, routes, planner, checker, offer test, CRM file a
 Map data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), under the Open Database Licence. Details: [`data/README.md`](data/README.md). Code: [MIT](LICENSE).
 
 An independent project, not connected to any business shown.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
